@@ -1,0 +1,1178 @@
+[
+ {
+  "quem": "malu",
+  "frase": "Você sabia que o seu intestino funciona igual uma esteira de supermercado?",
+  "inicio": 0.048,
+  "fim": 4.27,
+  "palavras": [
+   {
+    "p": "Você",
+    "inicio": 0.048
+   },
+   {
+    "p": "sabia",
+    "inicio": 0.26
+   },
+   {
+    "p": "que",
+    "inicio": 0.767
+   },
+   {
+    "p": "o",
+    "inicio": 0.85
+   },
+   {
+    "p": "seu",
+    "inicio": 0.885
+   },
+   {
+    "p": "intestino",
+    "inicio": 1.062
+   },
+   {
+    "p": "funciona",
+    "inicio": 1.534
+   },
+   {
+    "p": "igual",
+    "inicio": 2.229
+   },
+   {
+    "p": "uma",
+    "inicio": 2.63
+   },
+   {
+    "p": "esteira",
+    "inicio": 2.737
+   },
+   {
+    "p": "de",
+    "inicio": 3.244
+   },
+   {
+    "p": "supermercado?",
+    "inicio": 3.338
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "E que, quando essa esteira para, a barriga fica estufada feito um balão, mesmo você comendo direitinho?",
+  "inicio": 4.588,
+  "fim": 10.154,
+  "palavras": [
+   {
+    "p": "E",
+    "inicio": 4.588
+   },
+   {
+    "p": "que,",
+    "inicio": 4.694
+   },
+   {
+    "p": "quando",
+    "inicio": 5.13
+   },
+   {
+    "p": "essa",
+    "inicio": 5.354
+   },
+   {
+    "p": "esteira",
+    "inicio": 5.52
+   },
+   {
+    "p": "para,",
+    "inicio": 5.885
+   },
+   {
+    "p": "a",
+    "inicio": 6.357
+   },
+   {
+    "p": "barriga",
+    "inicio": 6.404
+   },
+   {
+    "p": "fica",
+    "inicio": 6.888
+   },
+   {
+    "p": "estufada",
+    "inicio": 7.064
+   },
+   {
+    "p": "feito",
+    "inicio": 7.63
+   },
+   {
+    "p": "um",
+    "inicio": 7.913
+   },
+   {
+    "p": "balão,",
+    "inicio": 7.972
+   },
+   {
+    "p": "mesmo",
+    "inicio": 8.645
+   },
+   {
+    "p": "você",
+    "inicio": 8.928
+   },
+   {
+    "p": "comendo",
+    "inicio": 9.14
+   },
+   {
+    "p": "direitinho?",
+    "inicio": 9.529
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Pra ela andar, precisa de duas coisas: volume e água. E quem dá esse volume é a fibra.",
+  "inicio": 10.484,
+  "fim": 16.18,
+  "palavras": [
+   {
+    "p": "Pra",
+    "inicio": 10.484
+   },
+   {
+    "p": "ela",
+    "inicio": 10.637
+   },
+   {
+    "p": "andar,",
+    "inicio": 10.814
+   },
+   {
+    "p": "precisa",
+    "inicio": 11.392
+   },
+   {
+    "p": "de",
+    "inicio": 11.817
+   },
+   {
+    "p": "duas",
+    "inicio": 11.911
+   },
+   {
+    "p": "coisas:",
+    "inicio": 12.218
+   },
+   {
+    "p": "volume",
+    "inicio": 12.972
+   },
+   {
+    "p": "e",
+    "inicio": 13.645
+   },
+   {
+    "p": "água.",
+    "inicio": 13.762
+   },
+   {
+    "p": "E",
+    "inicio": 14.423
+   },
+   {
+    "p": "quem",
+    "inicio": 14.494
+   },
+   {
+    "p": "dá",
+    "inicio": 14.694
+   },
+   {
+    "p": "esse",
+    "inicio": 14.871
+   },
+   {
+    "p": "volume",
+    "inicio": 15.048
+   },
+   {
+    "p": "é",
+    "inicio": 15.508
+   },
+   {
+    "p": "a",
+    "inicio": 15.637
+   },
+   {
+    "p": "fibra.",
+    "inicio": 15.696
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Só que a maioria das pessoas come bem menos fibra do que o corpo precisa por dia.",
+  "inicio": 16.498,
+  "fim": 20.531,
+  "palavras": [
+   {
+    "p": "Só",
+    "inicio": 16.498
+   },
+   {
+    "p": "que",
+    "inicio": 16.746
+   },
+   {
+    "p": "a",
+    "inicio": 16.829
+   },
+   {
+    "p": "maioria",
+    "inicio": 16.852
+   },
+   {
+    "p": "das",
+    "inicio": 17.277
+   },
+   {
+    "p": "pessoas",
+    "inicio": 17.43
+   },
+   {
+    "p": "come",
+    "inicio": 17.878
+   },
+   {
+    "p": "bem",
+    "inicio": 18.09
+   },
+   {
+    "p": "menos",
+    "inicio": 18.362
+   },
+   {
+    "p": "fibra",
+    "inicio": 18.668
+   },
+   {
+    "p": "do",
+    "inicio": 19.081
+   },
+   {
+    "p": "que",
+    "inicio": 19.175
+   },
+   {
+    "p": "o",
+    "inicio": 19.27
+   },
+   {
+    "p": "corpo",
+    "inicio": 19.329
+   },
+   {
+    "p": "precisa",
+    "inicio": 19.6
+   },
+   {
+    "p": "por",
+    "inicio": 20.024
+   },
+   {
+    "p": "dia.",
+    "inicio": 20.201
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Aí você tenta comer mamão todo dia, e na terceira semana já enjoou.",
+  "inicio": 20.862,
+  "fim": 24.706,
+  "palavras": [
+   {
+    "p": "Aí",
+    "inicio": 20.862
+   },
+   {
+    "p": "você",
+    "inicio": 21.18
+   },
+   {
+    "p": "tenta",
+    "inicio": 21.369
+   },
+   {
+    "p": "comer",
+    "inicio": 21.652
+   },
+   {
+    "p": "mamão",
+    "inicio": 21.876
+   },
+   {
+    "p": "todo",
+    "inicio": 22.253
+   },
+   {
+    "p": "dia,",
+    "inicio": 22.583
+   },
+   {
+    "p": "e",
+    "inicio": 23.126
+   },
+   {
+    "p": "na",
+    "inicio": 23.173
+   },
+   {
+    "p": "terceira",
+    "inicio": 23.303
+   },
+   {
+    "p": "semana",
+    "inicio": 23.692
+   },
+   {
+    "p": "já",
+    "inicio": 24.105
+   },
+   {
+    "p": "enjoou.",
+    "inicio": 24.246
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Tenta laxante, que até resolve no dia, mas não é coisa pra tomar todo dia.",
+  "inicio": 25.035,
+  "fim": 29.116,
+  "palavras": [
+   {
+    "p": "Tenta",
+    "inicio": 25.035
+   },
+   {
+    "p": "laxante,",
+    "inicio": 25.295
+   },
+   {
+    "p": "que",
+    "inicio": 26.026
+   },
+   {
+    "p": "até",
+    "inicio": 26.097
+   },
+   {
+    "p": "resolve",
+    "inicio": 26.309
+   },
+   {
+    "p": "no",
+    "inicio": 26.792
+   },
+   {
+    "p": "dia,",
+    "inicio": 26.922
+   },
+   {
+    "p": "mas",
+    "inicio": 27.476
+   },
+   {
+    "p": "não",
+    "inicio": 27.606
+   },
+   {
+    "p": "é",
+    "inicio": 27.83
+   },
+   {
+    "p": "coisa",
+    "inicio": 27.901
+   },
+   {
+    "p": "pra",
+    "inicio": 28.184
+   },
+   {
+    "p": "tomar",
+    "inicio": 28.29
+   },
+   {
+    "p": "todo",
+    "inicio": 28.538
+   },
+   {
+    "p": "dia.",
+    "inicio": 28.785
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "E aí você descobre o psyllium em pó, mistura na água, e o copo vira uma gosma que ninguém consegue engolir.",
+  "inicio": 29.435,
+  "fim": 34.906,
+  "palavras": [
+   {
+    "p": "E",
+    "inicio": 29.435
+   },
+   {
+    "p": "aí",
+    "inicio": 29.505
+   },
+   {
+    "p": "você",
+    "inicio": 29.718
+   },
+   {
+    "p": "descobre",
+    "inicio": 29.954
+   },
+   {
+    "p": "o",
+    "inicio": 30.331
+   },
+   {
+    "p": "psyllium",
+    "inicio": 30.378
+   },
+   {
+    "p": "em",
+    "inicio": 30.803
+   },
+   {
+    "p": "pó,",
+    "inicio": 30.921
+   },
+   {
+    "p": "mistura",
+    "inicio": 31.439
+   },
+   {
+    "p": "na",
+    "inicio": 31.864
+   },
+   {
+    "p": "água,",
+    "inicio": 31.946
+   },
+   {
+    "p": "e",
+    "inicio": 32.513
+   },
+   {
+    "p": "o",
+    "inicio": 32.583
+   },
+   {
+    "p": "copo",
+    "inicio": 32.666
+   },
+   {
+    "p": "vira",
+    "inicio": 32.972
+   },
+   {
+    "p": "uma",
+    "inicio": 33.185
+   },
+   {
+    "p": "gosma",
+    "inicio": 33.338
+   },
+   {
+    "p": "que",
+    "inicio": 33.692
+   },
+   {
+    "p": "ninguém",
+    "inicio": 33.798
+   },
+   {
+    "p": "consegue",
+    "inicio": 34.128
+   },
+   {
+    "p": "engolir.",
+    "inicio": 34.517
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "E isso tem explicação: o psyllium é a casca de uma sementinha que, quando encontra água, vira um gel.",
+  "inicio": 35.237,
+  "fim": 41.097,
+  "palavras": [
+   {
+    "p": "E",
+    "inicio": 35.237
+   },
+   {
+    "p": "isso",
+    "inicio": 35.39
+   },
+   {
+    "p": "tem",
+    "inicio": 35.626
+   },
+   {
+    "p": "explicação:",
+    "inicio": 35.744
+   },
+   {
+    "p": "o",
+    "inicio": 36.675
+   },
+   {
+    "p": "psyllium",
+    "inicio": 36.734
+   },
+   {
+    "p": "é",
+    "inicio": 37.336
+   },
+   {
+    "p": "a",
+    "inicio": 37.442
+   },
+   {
+    "p": "casca",
+    "inicio": 37.501
+   },
+   {
+    "p": "de",
+    "inicio": 37.902
+   },
+   {
+    "p": "uma",
+    "inicio": 37.972
+   },
+   {
+    "p": "sementinha",
+    "inicio": 38.079
+   },
+   {
+    "p": "que,",
+    "inicio": 38.798
+   },
+   {
+    "p": "quando",
+    "inicio": 39.222
+   },
+   {
+    "p": "encontra",
+    "inicio": 39.423
+   },
+   {
+    "p": "água,",
+    "inicio": 39.859
+   },
+   {
+    "p": "vira",
+    "inicio": 40.402
+   },
+   {
+    "p": "um",
+    "inicio": 40.661
+   },
+   {
+    "p": "gel.",
+    "inicio": 40.744
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "E esse gel ocupa espaço no estômago e ajuda a dar saciedade. Com menos vontade de beliscar, fica mais fácil emagrecer. Não é mágica, mas pode ajudar.",
+  "inicio": 41.428,
+  "fim": 50.885,
+  "palavras": [
+   {
+    "p": "E",
+    "inicio": 41.428
+   },
+   {
+    "p": "esse",
+    "inicio": 41.557
+   },
+   {
+    "p": "gel",
+    "inicio": 41.793
+   },
+   {
+    "p": "ocupa",
+    "inicio": 42.135
+   },
+   {
+    "p": "espaço",
+    "inicio": 42.418
+   },
+   {
+    "p": "no",
+    "inicio": 42.878
+   },
+   {
+    "p": "estômago",
+    "inicio": 42.937
+   },
+   {
+    "p": "e",
+    "inicio": 43.597
+   },
+   {
+    "p": "ajuda",
+    "inicio": 43.68
+   },
+   {
+    "p": "a",
+    "inicio": 44.116
+   },
+   {
+    "p": "dar",
+    "inicio": 44.14
+   },
+   {
+    "p": "saciedade.",
+    "inicio": 44.27
+   },
+   {
+    "p": "Com",
+    "inicio": 45.342
+   },
+   {
+    "p": "menos",
+    "inicio": 45.519
+   },
+   {
+    "p": "vontade",
+    "inicio": 45.837
+   },
+   {
+    "p": "de",
+    "inicio": 46.333
+   },
+   {
+    "p": "beliscar,",
+    "inicio": 46.403
+   },
+   {
+    "p": "fica",
+    "inicio": 47.193
+   },
+   {
+    "p": "mais",
+    "inicio": 47.394
+   },
+   {
+    "p": "fácil",
+    "inicio": 47.642
+   },
+   {
+    "p": "emagrecer.",
+    "inicio": 48.031
+   },
+   {
+    "p": "Não",
+    "inicio": 48.963
+   },
+   {
+    "p": "é",
+    "inicio": 49.246
+   },
+   {
+    "p": "mágica,",
+    "inicio": 49.317
+   },
+   {
+    "p": "mas",
+    "inicio": 50.06
+   },
+   {
+    "p": "pode",
+    "inicio": 50.248
+   },
+   {
+    "p": "ajudar.",
+    "inicio": 50.496
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Finalmente, entra o psyllium em cápsula.",
+  "inicio": 51.215,
+  "fim": 53.621,
+  "palavras": [
+   {
+    "p": "Finalmente,",
+    "inicio": 51.215
+   },
+   {
+    "p": "entra",
+    "inicio": 52.147
+   },
+   {
+    "p": "o",
+    "inicio": 52.395
+   },
+   {
+    "p": "psyllium",
+    "inicio": 52.454
+   },
+   {
+    "p": "em",
+    "inicio": 52.996
+   },
+   {
+    "p": "cápsula.",
+    "inicio": 53.102
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Você toma duas cápsulas com um copo de água, sem gosto e sem gosma, e mantém o psyllium na rotina.",
+  "inicio": 53.939,
+  "fim": 59.363,
+  "palavras": [
+   {
+    "p": "Você",
+    "inicio": 53.939
+   },
+   {
+    "p": "toma",
+    "inicio": 54.139
+   },
+   {
+    "p": "duas",
+    "inicio": 54.363
+   },
+   {
+    "p": "cápsulas",
+    "inicio": 54.634
+   },
+   {
+    "p": "com",
+    "inicio": 55.165
+   },
+   {
+    "p": "um",
+    "inicio": 55.307
+   },
+   {
+    "p": "copo",
+    "inicio": 55.366
+   },
+   {
+    "p": "de",
+    "inicio": 55.649
+   },
+   {
+    "p": "água,",
+    "inicio": 55.755
+   },
+   {
+    "p": "sem",
+    "inicio": 56.262
+   },
+   {
+    "p": "gosto",
+    "inicio": 56.521
+   },
+   {
+    "p": "e",
+    "inicio": 57.005
+   },
+   {
+    "p": "sem",
+    "inicio": 57.04
+   },
+   {
+    "p": "gosma,",
+    "inicio": 57.264
+   },
+   {
+    "p": "e",
+    "inicio": 57.818
+   },
+   {
+    "p": "mantém",
+    "inicio": 57.866
+   },
+   {
+    "p": "o",
+    "inicio": 58.231
+   },
+   {
+    "p": "psyllium",
+    "inicio": 58.29
+   },
+   {
+    "p": "na",
+    "inicio": 58.75
+   },
+   {
+    "p": "rotina.",
+    "inicio": 58.844
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Sem glúten, sem açúcar, sem lactose, e já passou de duzentos mil vendidos.",
+  "inicio": 59.682,
+  "fim": 64.469,
+  "palavras": [
+   {
+    "p": "Sem",
+    "inicio": 59.682
+   },
+   {
+    "p": "glúten,",
+    "inicio": 59.976
+   },
+   {
+    "p": "sem",
+    "inicio": 60.554
+   },
+   {
+    "p": "açúcar,",
+    "inicio": 60.802
+   },
+   {
+    "p": "sem",
+    "inicio": 61.521
+   },
+   {
+    "p": "lactose,",
+    "inicio": 61.745
+   },
+   {
+    "p": "e",
+    "inicio": 62.512
+   },
+   {
+    "p": "já",
+    "inicio": 62.559
+   },
+   {
+    "p": "passou",
+    "inicio": 62.736
+   },
+   {
+    "p": "de",
+    "inicio": 63.101
+   },
+   {
+    "p": "duzentos",
+    "inicio": 63.196
+   },
+   {
+    "p": "mil",
+    "inicio": 63.644
+   },
+   {
+    "p": "vendidos.",
+    "inicio": 63.821
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Intestino é esteira: sem fibra, ela para.",
+  "inicio": 64.789,
+  "fim": 67.619,
+  "palavras": [
+   {
+    "p": "Intestino",
+    "inicio": 64.789
+   },
+   {
+    "p": "é",
+    "inicio": 65.367
+   },
+   {
+    "p": "esteira:",
+    "inicio": 65.426
+   },
+   {
+    "p": "sem",
+    "inicio": 66.145
+   },
+   {
+    "p": "fibra,",
+    "inicio": 66.393
+   },
+   {
+    "p": "ela",
+    "inicio": 67.053
+   },
+   {
+    "p": "para.",
+    "inicio": 67.277
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "E olha: nesse link ele tá quase pela metade do preço, só que esse preço não dura muito.",
+  "inicio": 67.937,
+  "fim": 72.666,
+  "palavras": [
+   {
+    "p": "E",
+    "inicio": 67.937
+   },
+   {
+    "p": "olha:",
+    "inicio": 68.055
+   },
+   {
+    "p": "nesse",
+    "inicio": 68.633
+   },
+   {
+    "p": "link",
+    "inicio": 68.869
+   },
+   {
+    "p": "ele",
+    "inicio": 69.163
+   },
+   {
+    "p": "tá",
+    "inicio": 69.293
+   },
+   {
+    "p": "quase",
+    "inicio": 69.411
+   },
+   {
+    "p": "pela",
+    "inicio": 69.8
+   },
+   {
+    "p": "metade",
+    "inicio": 69.965
+   },
+   {
+    "p": "do",
+    "inicio": 70.413
+   },
+   {
+    "p": "preço,",
+    "inicio": 70.496
+   },
+   {
+    "p": "só",
+    "inicio": 71.097
+   },
+   {
+    "p": "que",
+    "inicio": 71.263
+   },
+   {
+    "p": "esse",
+    "inicio": 71.321
+   },
+   {
+    "p": "preço",
+    "inicio": 71.463
+   },
+   {
+    "p": "não",
+    "inicio": 71.793
+   },
+   {
+    "p": "dura",
+    "inicio": 72.064
+   },
+   {
+    "p": "muito.",
+    "inicio": 72.277
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Pelo preço de um lanche, vale testar: na melhor das hipóteses, você sente a diferença na sua rotina.",
+  "inicio": 72.995,
+  "fim": 78.432,
+  "palavras": [
+   {
+    "p": "Pelo",
+    "inicio": 72.995
+   },
+   {
+    "p": "preço",
+    "inicio": 73.172
+   },
+   {
+    "p": "de",
+    "inicio": 73.467
+   },
+   {
+    "p": "um",
+    "inicio": 73.55
+   },
+   {
+    "p": "lanche,",
+    "inicio": 73.644
+   },
+   {
+    "p": "vale",
+    "inicio": 74.21
+   },
+   {
+    "p": "testar:",
+    "inicio": 74.481
+   },
+   {
+    "p": "na",
+    "inicio": 75.165
+   },
+   {
+    "p": "melhor",
+    "inicio": 75.271
+   },
+   {
+    "p": "das",
+    "inicio": 75.649
+   },
+   {
+    "p": "hipóteses,",
+    "inicio": 75.755
+   },
+   {
+    "p": "você",
+    "inicio": 76.604
+   },
+   {
+    "p": "sente",
+    "inicio": 76.792
+   },
+   {
+    "p": "a",
+    "inicio": 77.123
+   },
+   {
+    "p": "diferença",
+    "inicio": 77.17
+   },
+   {
+    "p": "na",
+    "inicio": 77.653
+   },
+   {
+    "p": "sua",
+    "inicio": 77.748
+   },
+   {
+    "p": "rotina.",
+    "inicio": 77.925
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Deixei o link aqui no carrinho laranja. Se você sair desse vídeo, talvez não ache mais esse link com esse preço.",
+  "inicio": 78.751,
+  "fim": 84.941,
+  "palavras": [
+   {
+    "p": "Deixei",
+    "inicio": 78.751
+   },
+   {
+    "p": "o",
+    "inicio": 79.234
+   },
+   {
+    "p": "link",
+    "inicio": 79.281
+   },
+   {
+    "p": "aqui",
+    "inicio": 79.612
+   },
+   {
+    "p": "no",
+    "inicio": 79.8
+   },
+   {
+    "p": "carrinho",
+    "inicio": 79.883
+   },
+   {
+    "p": "laranja.",
+    "inicio": 80.237
+   },
+   {
+    "p": "Se",
+    "inicio": 81.061
+   },
+   {
+    "p": "você",
+    "inicio": 81.25
+   },
+   {
+    "p": "sair",
+    "inicio": 81.521
+   },
+   {
+    "p": "desse",
+    "inicio": 81.863
+   },
+   {
+    "p": "vídeo,",
+    "inicio": 82.123
+   },
+   {
+    "p": "talvez",
+    "inicio": 82.665
+   },
+   {
+    "p": "não",
+    "inicio": 82.984
+   },
+   {
+    "p": "ache",
+    "inicio": 83.196
+   },
+   {
+    "p": "mais",
+    "inicio": 83.443
+   },
+   {
+    "p": "esse",
+    "inicio": 83.715
+   },
+   {
+    "p": "link",
+    "inicio": 83.962
+   },
+   {
+    "p": "com",
+    "inicio": 84.281
+   },
+   {
+    "p": "esse",
+    "inicio": 84.399
+   },
+   {
+    "p": "preço.",
+    "inicio": 84.552
+   }
+  ]
+ }
+]
