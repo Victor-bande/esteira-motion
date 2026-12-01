@@ -10,6 +10,9 @@ v1 · 27/11/2026 · orquestrador. Formato e psicologia: `01-BASE/STICKMAN/FORMAT
 ## Entrada (o mínimo)
 Produto na biblioteca (`03-PRODUTOS/P-…/CARTAO.md` + `fotos/`) · uma estrutura (E06–E09 ou nova) · o tema (dor + porquê escondido). Faltou produto → `dossie-produto` antes. Faltou tema → propor 3 do MVM/dossiê em 1 linha cada.
 
+## Regra de ouro (v3 · 01/12)
+Clareza e ritmo: FORMATO §0a (uma ideia por frase, um sentido só, fala de amiga; gancho "passa/fica"; ritmo de música).
+
 ## Regra de ouro (v2 · 27/11)
 Ler `FORMATO.md` §0, §0b e §0c (o padrão-mestre). Gancho de conversa com frase completa · 1 coisa nova com nome + analogia · aula primeiro, produto entre 40% e 60% · **entregar Produto + Resumo + Roteiro e esperar o ok antes do motion**.
 

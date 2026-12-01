@@ -34,3 +34,4 @@ v1 · 20/11/2026 · orquestrador. Toda correção do dono entra aqui. Repetiu 2 
 | 28/11/2026 | stickman | Pose com braço a mais flutuando (apontando_a/c tinham o braço do vizinho da folha) | Poses limpas; conferir toda pose na folha de checagem | → corrigido nas poses |
 | 28/11/2026 | stickman | Pote no CTA descentralizado e pequeno | Produto centralizado e grande no CTA; boneco ao lado sem cobrir | → promovida (skill stickman, CTA) |
 | 28/11/2026 | roteiro | Final só emocional | Fechar com razão: preço BF quase metade, "tá acabando", "vale testar pelo preço", "nesse link", "se sair do vídeo talvez não ache" (⚠️ envelhece: trocar após a BF) | → promovida (skill stickman, CTA) |
+| 01/12/2026 | roteiro | Dor ambígua ("estufada"), pouco humano | Uma ideia por frase, um sentido só, fala de amiga; gancho passa/fica; ritmo de música | → promovida (FORMATO §0a, skill stickman) |

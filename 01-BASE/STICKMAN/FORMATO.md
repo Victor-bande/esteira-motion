@@ -17,6 +17,12 @@ v2 · 27/11/2026 · orquestrador · **VALE ESTA SEÇÃO (v2)** · fontes: 7 vira
 7. **Frase-síntese que vira regra + recompensa:** "Não disfarça, remove." · "Parabéns, você levou a praia pro banheiro." · "Nariz lisinho de novo." Depois, **uma ação** (carrinho laranja).
 - O produto entra entre **40% e 60%**. Antes disso é só aula: **não pode parecer venda**.
 
+## 0a. Clareza e ritmo (dono 01/12 · REGRA PERMANENTE)
+- **Público amplo do TikTok: uma ideia por frase, com um sentido só.** Nada de palavra que abra mais de uma leitura ("estufada" pode ser comida, gordura ou mal-estar → dizer "passa dias sem conseguir ir ao banheiro e a barriga fica inchada e dura no fim do dia").
+- **Fala de amiga, humanizada:** é um pitch de vendas disfarçado de conversa. A pessoa tem que entender de primeira, sem pensar.
+- **Gancho "passa / fica" (aprovado):** "Se você não quer [desejo concreto], pode passar o vídeo. Mas se você quer, fica aqui. Porque se você [dor concreta, com um sentido só], pode ter certeza: [verdade que tira a culpa dela e aponta o culpado]." Exemplo-modelo: *"Se você não quer fechar a sua calça jeans sem precisar prender a respiração, pode passar o vídeo. Mas se você quer, fica aqui. Porque se você passa dias sem conseguir ir ao banheiro e a sua barriga fica inchada e dura no fim do dia, pode ter certeza: não é gordura. É o seu intestino parado."*
+- **Ritmo de música:** frases curtas em sequência (batida), uma frase mais longa que explica (refrão), repetição da palavra-chave ("esteira"), perguntas que a própria narradora responde, e uma pausa de efeito antes da virada ("E sabe o pior?").
+
 ## 0b. Visual do padrão (motion dos virais + bonequinho apresentador)
 - Uma **cena-mundo** por vídeo (boca gigante, nariz, pele em corte, fio de cabelo) que vai mudando com a fala; câmera entra e sai.
 - **O bonequinho é o apresentador:** está sempre no take, ao lado da cena, aponta, pula de um lado para o outro, reage, demonstra.
