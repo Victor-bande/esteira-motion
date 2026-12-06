@@ -1,0 +1,1202 @@
+[
+ {
+  "quem": "malu",
+  "frase": "Se você não quer fechar a sua calça jeans sem precisar prender a respiração, pode passar o vídeo.",
+  "inicio": 0.045,
+  "fim": 4.554,
+  "palavras": [
+   {
+    "p": "Se",
+    "inicio": 0.045
+   },
+   {
+    "p": "você",
+    "inicio": 0.179
+   },
+   {
+    "p": "não",
+    "inicio": 0.379
+   },
+   {
+    "p": "quer",
+    "inicio": 0.491
+   },
+   {
+    "p": "fechar",
+    "inicio": 0.636
+   },
+   {
+    "p": "a",
+    "inicio": 0.938
+   },
+   {
+    "p": "sua",
+    "inicio": 0.971
+   },
+   {
+    "p": "calça",
+    "inicio": 1.127
+   },
+   {
+    "p": "jeans",
+    "inicio": 1.429
+   },
+   {
+    "p": "sem",
+    "inicio": 1.741
+   },
+   {
+    "p": "precisar",
+    "inicio": 1.953
+   },
+   {
+    "p": "prender",
+    "inicio": 2.411
+   },
+   {
+    "p": "a",
+    "inicio": 2.757
+   },
+   {
+    "p": "respiração,",
+    "inicio": 2.79
+   },
+   {
+    "p": "pode",
+    "inicio": 3.583
+   },
+   {
+    "p": "passar",
+    "inicio": 3.795
+   },
+   {
+    "p": "o",
+    "inicio": 4.141
+   },
+   {
+    "p": "vídeo.",
+    "inicio": 4.185
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Mas se você quer, fica aqui.",
+  "inicio": 4.866,
+  "fim": 6.306,
+  "palavras": [
+   {
+    "p": "Mas",
+    "inicio": 4.866
+   },
+   {
+    "p": "se",
+    "inicio": 5.067
+   },
+   {
+    "p": "você",
+    "inicio": 5.134
+   },
+   {
+    "p": "quer,",
+    "inicio": 5.346
+   },
+   {
+    "p": "fica",
+    "inicio": 5.792
+   },
+   {
+    "p": "aqui.",
+    "inicio": 5.993
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Porque se você passa dias sem conseguir ir ao banheiro e a sua barriga fica inchada e dura no fim do dia, pode ter certeza: não é gordura. É o seu intestino parado.",
+  "inicio": 6.618,
+  "fim": 15.391,
+  "palavras": [
+   {
+    "p": "Porque",
+    "inicio": 6.618
+   },
+   {
+    "p": "se",
+    "inicio": 6.83
+   },
+   {
+    "p": "você",
+    "inicio": 6.92
+   },
+   {
+    "p": "passa",
+    "inicio": 7.076
+   },
+   {
+    "p": "dias",
+    "inicio": 7.344
+   },
+   {
+    "p": "sem",
+    "inicio": 7.612
+   },
+   {
+    "p": "conseguir",
+    "inicio": 7.757
+   },
+   {
+    "p": "ir",
+    "inicio": 8.192
+   },
+   {
+    "p": "ao",
+    "inicio": 8.315
+   },
+   {
+    "p": "banheiro",
+    "inicio": 8.393
+   },
+   {
+    "p": "e",
+    "inicio": 8.839
+   },
+   {
+    "p": "a",
+    "inicio": 8.906
+   },
+   {
+    "p": "sua",
+    "inicio": 8.94
+   },
+   {
+    "p": "barriga",
+    "inicio": 9.107
+   },
+   {
+    "p": "fica",
+    "inicio": 9.52
+   },
+   {
+    "p": "inchada",
+    "inicio": 9.721
+   },
+   {
+    "p": "e",
+    "inicio": 10.346
+   },
+   {
+    "p": "dura",
+    "inicio": 10.424
+   },
+   {
+    "p": "no",
+    "inicio": 10.681
+   },
+   {
+    "p": "fim",
+    "inicio": 10.77
+   },
+   {
+    "p": "do",
+    "inicio": 10.96
+   },
+   {
+    "p": "dia,",
+    "inicio": 11.06
+   },
+   {
+    "p": "pode",
+    "inicio": 11.54
+   },
+   {
+    "p": "ter",
+    "inicio": 11.741
+   },
+   {
+    "p": "certeza:",
+    "inicio": 11.83
+   },
+   {
+    "p": "não",
+    "inicio": 12.656
+   },
+   {
+    "p": "é",
+    "inicio": 12.946
+   },
+   {
+    "p": "gordura.",
+    "inicio": 13.036
+   },
+   {
+    "p": "É",
+    "inicio": 13.884
+   },
+   {
+    "p": "o",
+    "inicio": 14.018
+   },
+   {
+    "p": "seu",
+    "inicio": 14.096
+   },
+   {
+    "p": "intestino",
+    "inicio": 14.308
+   },
+   {
+    "p": "parado.",
+    "inicio": 14.911
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Pensa no seu intestino como uma esteira de supermercado.",
+  "inicio": 15.692,
+  "fim": 18.56,
+  "palavras": [
+   {
+    "p": "Pensa",
+    "inicio": 15.692
+   },
+   {
+    "p": "no",
+    "inicio": 15.982
+   },
+   {
+    "p": "seu",
+    "inicio": 16.071
+   },
+   {
+    "p": "intestino",
+    "inicio": 16.216
+   },
+   {
+    "p": "como",
+    "inicio": 16.797
+   },
+   {
+    "p": "uma",
+    "inicio": 16.975
+   },
+   {
+    "p": "esteira",
+    "inicio": 17.087
+   },
+   {
+    "p": "de",
+    "inicio": 17.578
+   },
+   {
+    "p": "supermercado.",
+    "inicio": 17.679
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "A comida entra. A esteira anda. Você vai ao banheiro.",
+  "inicio": 18.884,
+  "fim": 22.713,
+  "palavras": [
+   {
+    "p": "A",
+    "inicio": 18.884
+   },
+   {
+    "p": "comida",
+    "inicio": 18.962
+   },
+   {
+    "p": "entra.",
+    "inicio": 19.498
+   },
+   {
+    "p": "A",
+    "inicio": 20.179
+   },
+   {
+    "p": "esteira",
+    "inicio": 20.268
+   },
+   {
+    "p": "anda.",
+    "inicio": 20.815
+   },
+   {
+    "p": "Você",
+    "inicio": 21.463
+   },
+   {
+    "p": "vai",
+    "inicio": 21.865
+   },
+   {
+    "p": "ao",
+    "inicio": 22.088
+   },
+   {
+    "p": "banheiro.",
+    "inicio": 22.189
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Simples.",
+  "inicio": 23.025,
+  "fim": 23.694,
+  "palavras": [
+   {
+    "p": "Simples.",
+    "inicio": 23.025
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Só que ela só anda com duas coisas: fibra e água.",
+  "inicio": 23.997,
+  "fim": 26.921,
+  "palavras": [
+   {
+    "p": "Só",
+    "inicio": 23.997
+   },
+   {
+    "p": "que",
+    "inicio": 24.231
+   },
+   {
+    "p": "ela",
+    "inicio": 24.298
+   },
+   {
+    "p": "só",
+    "inicio": 24.421
+   },
+   {
+    "p": "anda",
+    "inicio": 24.633
+   },
+   {
+    "p": "com",
+    "inicio": 24.879
+   },
+   {
+    "p": "duas",
+    "inicio": 25.057
+   },
+   {
+    "p": "coisas:",
+    "inicio": 25.336
+   },
+   {
+    "p": "fibra",
+    "inicio": 26.05
+   },
+   {
+    "p": "e",
+    "inicio": 26.497
+   },
+   {
+    "p": "água.",
+    "inicio": 26.597
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "E sabe o pior?",
+  "inicio": 27.222,
+  "fim": 28.004,
+  "palavras": [
+   {
+    "p": "E",
+    "inicio": 27.222
+   },
+   {
+    "p": "sabe",
+    "inicio": 27.3
+   },
+   {
+    "p": "o",
+    "inicio": 27.613
+   },
+   {
+    "p": "pior?",
+    "inicio": 27.646
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Quase ninguém come a fibra que precisa. Aí a esteira para. A comida fica. A barriga incha.",
+  "inicio": 28.304,
+  "fim": 34.252,
+  "palavras": [
+   {
+    "p": "Quase",
+    "inicio": 28.304
+   },
+   {
+    "p": "ninguém",
+    "inicio": 28.616
+   },
+   {
+    "p": "come",
+    "inicio": 29.04
+   },
+   {
+    "p": "a",
+    "inicio": 29.219
+   },
+   {
+    "p": "fibra",
+    "inicio": 29.275
+   },
+   {
+    "p": "que",
+    "inicio": 29.609
+   },
+   {
+    "p": "precisa.",
+    "inicio": 29.688
+   },
+   {
+    "p": "Aí",
+    "inicio": 30.537
+   },
+   {
+    "p": "a",
+    "inicio": 30.872
+   },
+   {
+    "p": "esteira",
+    "inicio": 30.928
+   },
+   {
+    "p": "para.",
+    "inicio": 31.43
+   },
+   {
+    "p": "A",
+    "inicio": 32.044
+   },
+   {
+    "p": "comida",
+    "inicio": 32.133
+   },
+   {
+    "p": "fica.",
+    "inicio": 32.635
+   },
+   {
+    "p": "A",
+    "inicio": 33.371
+   },
+   {
+    "p": "barriga",
+    "inicio": 33.449
+   },
+   {
+    "p": "incha.",
+    "inicio": 33.862
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Aí você tenta mamão todo dia. Enjoa.",
+  "inicio": 34.554,
+  "fim": 37.121,
+  "palavras": [
+   {
+    "p": "Aí",
+    "inicio": 34.554
+   },
+   {
+    "p": "você",
+    "inicio": 34.844
+   },
+   {
+    "p": "tenta",
+    "inicio": 35.056
+   },
+   {
+    "p": "mamão",
+    "inicio": 35.324
+   },
+   {
+    "p": "todo",
+    "inicio": 35.647
+   },
+   {
+    "p": "dia.",
+    "inicio": 35.949
+   },
+   {
+    "p": "Enjoa.",
+    "inicio": 36.618
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Tenta laxante. Funciona hoje, mas não dá pra tomar todo dia.",
+  "inicio": 37.422,
+  "fim": 41.151,
+  "palavras": [
+   {
+    "p": "Tenta",
+    "inicio": 37.422
+   },
+   {
+    "p": "laxante.",
+    "inicio": 37.69
+   },
+   {
+    "p": "Funciona",
+    "inicio": 38.584
+   },
+   {
+    "p": "hoje,",
+    "inicio": 39.131
+   },
+   {
+    "p": "mas",
+    "inicio": 39.633
+   },
+   {
+    "p": "não",
+    "inicio": 39.778
+   },
+   {
+    "p": "dá",
+    "inicio": 39.946
+   },
+   {
+    "p": "pra",
+    "inicio": 40.124
+   },
+   {
+    "p": "tomar",
+    "inicio": 40.258
+   },
+   {
+    "p": "todo",
+    "inicio": 40.571
+   },
+   {
+    "p": "dia.",
+    "inicio": 40.827
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Tenta o psyllium em pó, e o copo vira uma gosma que ninguém consegue engolir.",
+  "inicio": 41.462,
+  "fim": 45.223,
+  "palavras": [
+   {
+    "p": "Tenta",
+    "inicio": 41.462
+   },
+   {
+    "p": "o",
+    "inicio": 41.797
+   },
+   {
+    "p": "psyllium",
+    "inicio": 41.842
+   },
+   {
+    "p": "em",
+    "inicio": 42.277
+   },
+   {
+    "p": "pó,",
+    "inicio": 42.377
+   },
+   {
+    "p": "e",
+    "inicio": 42.846
+   },
+   {
+    "p": "o",
+    "inicio": 42.924
+   },
+   {
+    "p": "copo",
+    "inicio": 43.002
+   },
+   {
+    "p": "vira",
+    "inicio": 43.326
+   },
+   {
+    "p": "uma",
+    "inicio": 43.504
+   },
+   {
+    "p": "gosma",
+    "inicio": 43.661
+   },
+   {
+    "p": "que",
+    "inicio": 44.018
+   },
+   {
+    "p": "ninguém",
+    "inicio": 44.129
+   },
+   {
+    "p": "consegue",
+    "inicio": 44.453
+   },
+   {
+    "p": "engolir.",
+    "inicio": 44.866
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "E tem motivo: o psyllium é a casca de uma sementinha que, com água, vira gel. E é esse gel que faz a esteira andar.",
+  "inicio": 45.525,
+  "fim": 52.3,
+  "palavras": [
+   {
+    "p": "E",
+    "inicio": 45.525
+   },
+   {
+    "p": "tem",
+    "inicio": 45.614
+   },
+   {
+    "p": "motivo:",
+    "inicio": 45.748
+   },
+   {
+    "p": "o",
+    "inicio": 46.462
+   },
+   {
+    "p": "psyllium",
+    "inicio": 46.529
+   },
+   {
+    "p": "é",
+    "inicio": 47.076
+   },
+   {
+    "p": "a",
+    "inicio": 47.176
+   },
+   {
+    "p": "casca",
+    "inicio": 47.221
+   },
+   {
+    "p": "de",
+    "inicio": 47.578
+   },
+   {
+    "p": "uma",
+    "inicio": 47.645
+   },
+   {
+    "p": "sementinha",
+    "inicio": 47.746
+   },
+   {
+    "p": "que,",
+    "inicio": 48.404
+   },
+   {
+    "p": "com",
+    "inicio": 48.761
+   },
+   {
+    "p": "água,",
+    "inicio": 48.973
+   },
+   {
+    "p": "vira",
+    "inicio": 49.509
+   },
+   {
+    "p": "gel.",
+    "inicio": 49.788
+   },
+   {
+    "p": "E",
+    "inicio": 50.414
+   },
+   {
+    "p": "é",
+    "inicio": 50.526
+   },
+   {
+    "p": "esse",
+    "inicio": 50.638
+   },
+   {
+    "p": "gel",
+    "inicio": 50.838
+   },
+   {
+    "p": "que",
+    "inicio": 51.184
+   },
+   {
+    "p": "faz",
+    "inicio": 51.285
+   },
+   {
+    "p": "a",
+    "inicio": 51.463
+   },
+   {
+    "p": "esteira",
+    "inicio": 51.564
+   },
+   {
+    "p": "andar.",
+    "inicio": 51.999
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "E de bônus, ele ajuda a dar saciedade. Menos vontade de beliscar. Pode ajudar a emagrecer, sem milagre.",
+  "inicio": 52.602,
+  "fim": 59.33,
+  "palavras": [
+   {
+    "p": "E",
+    "inicio": 52.602
+   },
+   {
+    "p": "de",
+    "inicio": 52.702
+   },
+   {
+    "p": "bônus,",
+    "inicio": 52.803
+   },
+   {
+    "p": "ele",
+    "inicio": 53.439
+   },
+   {
+    "p": "ajuda",
+    "inicio": 53.573
+   },
+   {
+    "p": "a",
+    "inicio": 54.075
+   },
+   {
+    "p": "dar",
+    "inicio": 54.108
+   },
+   {
+    "p": "saciedade.",
+    "inicio": 54.254
+   },
+   {
+    "p": "Menos",
+    "inicio": 55.28
+   },
+   {
+    "p": "vontade",
+    "inicio": 55.649
+   },
+   {
+    "p": "de",
+    "inicio": 56.207
+   },
+   {
+    "p": "beliscar.",
+    "inicio": 56.285
+   },
+   {
+    "p": "Pode",
+    "inicio": 57.098
+   },
+   {
+    "p": "ajudar",
+    "inicio": 57.31
+   },
+   {
+    "p": "a",
+    "inicio": 57.69
+   },
+   {
+    "p": "emagrecer,",
+    "inicio": 57.757
+   },
+   {
+    "p": "sem",
+    "inicio": 58.594
+   },
+   {
+    "p": "milagre.",
+    "inicio": 58.828
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Por isso eu gosto do psyllium em cápsula. Duas cápsulas com um copo de água. Sem gosto. Sem gosma.",
+  "inicio": 59.643,
+  "fim": 65.904,
+  "palavras": [
+   {
+    "p": "Por",
+    "inicio": 59.643
+   },
+   {
+    "p": "isso",
+    "inicio": 59.766
+   },
+   {
+    "p": "eu",
+    "inicio": 60.022
+   },
+   {
+    "p": "gosto",
+    "inicio": 60.1
+   },
+   {
+    "p": "do",
+    "inicio": 60.379
+   },
+   {
+    "p": "psyllium",
+    "inicio": 60.48
+   },
+   {
+    "p": "em",
+    "inicio": 60.982
+   },
+   {
+    "p": "cápsula.",
+    "inicio": 61.071
+   },
+   {
+    "p": "Duas",
+    "inicio": 61.842
+   },
+   {
+    "p": "cápsulas",
+    "inicio": 62.176
+   },
+   {
+    "p": "com",
+    "inicio": 62.701
+   },
+   {
+    "p": "um",
+    "inicio": 62.913
+   },
+   {
+    "p": "copo",
+    "inicio": 63.013
+   },
+   {
+    "p": "de",
+    "inicio": 63.337
+   },
+   {
+    "p": "água.",
+    "inicio": 63.449
+   },
+   {
+    "p": "Sem",
+    "inicio": 64.074
+   },
+   {
+    "p": "gosto.",
+    "inicio": 64.386
+   },
+   {
+    "p": "Sem",
+    "inicio": 65.134
+   },
+   {
+    "p": "gosma.",
+    "inicio": 65.446
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Intestino é esteira: sem fibra, ela para. Com fibra, ela anda.",
+  "inicio": 66.207,
+  "fim": 70.625,
+  "palavras": [
+   {
+    "p": "Intestino",
+    "inicio": 66.207
+   },
+   {
+    "p": "é",
+    "inicio": 66.809
+   },
+   {
+    "p": "esteira:",
+    "inicio": 66.876
+   },
+   {
+    "p": "sem",
+    "inicio": 67.579
+   },
+   {
+    "p": "fibra,",
+    "inicio": 67.814
+   },
+   {
+    "p": "ela",
+    "inicio": 68.416
+   },
+   {
+    "p": "para.",
+    "inicio": 68.617
+   },
+   {
+    "p": "Com",
+    "inicio": 69.252
+   },
+   {
+    "p": "fibra,",
+    "inicio": 69.386
+   },
+   {
+    "p": "ela",
+    "inicio": 70.022
+   },
+   {
+    "p": "anda.",
+    "inicio": 70.246
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "E olha: um pote rende um mês e sai menos de dois reais por dia.",
+  "inicio": 70.928,
+  "fim": 74.499,
+  "palavras": [
+   {
+    "p": "E",
+    "inicio": 70.928
+   },
+   {
+    "p": "olha:",
+    "inicio": 71.039
+   },
+   {
+    "p": "um",
+    "inicio": 71.508
+   },
+   {
+    "p": "pote",
+    "inicio": 71.642
+   },
+   {
+    "p": "rende",
+    "inicio": 71.943
+   },
+   {
+    "p": "um",
+    "inicio": 72.312
+   },
+   {
+    "p": "mês",
+    "inicio": 72.446
+   },
+   {
+    "p": "e",
+    "inicio": 72.68
+   },
+   {
+    "p": "sai",
+    "inicio": 72.803
+   },
+   {
+    "p": "menos",
+    "inicio": 72.992
+   },
+   {
+    "p": "de",
+    "inicio": 73.294
+   },
+   {
+    "p": "dois",
+    "inicio": 73.383
+   },
+   {
+    "p": "reais",
+    "inicio": 73.673
+   },
+   {
+    "p": "por",
+    "inicio": 73.997
+   },
+   {
+    "p": "dia.",
+    "inicio": 74.175
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Vale testar. Na pior das hipóteses, você testou. Na melhor, sua calça volta a fechar.",
+  "inicio": 74.799,
+  "fim": 80.604,
+  "palavras": [
+   {
+    "p": "Vale",
+    "inicio": 74.799
+   },
+   {
+    "p": "testar.",
+    "inicio": 75.167
+   },
+   {
+    "p": "Na",
+    "inicio": 75.904
+   },
+   {
+    "p": "pior",
+    "inicio": 76.071
+   },
+   {
+    "p": "das",
+    "inicio": 76.429
+   },
+   {
+    "p": "hipóteses,",
+    "inicio": 76.529
+   },
+   {
+    "p": "você",
+    "inicio": 77.366
+   },
+   {
+    "p": "testou.",
+    "inicio": 77.612
+   },
+   {
+    "p": "Na",
+    "inicio": 78.372
+   },
+   {
+    "p": "melhor,",
+    "inicio": 78.55
+   },
+   {
+    "p": "sua",
+    "inicio": 79.164
+   },
+   {
+    "p": "calça",
+    "inicio": 79.388
+   },
+   {
+    "p": "volta",
+    "inicio": 79.845
+   },
+   {
+    "p": "a",
+    "inicio": 80.202
+   },
+   {
+    "p": "fechar.",
+    "inicio": 80.236
+   }
+  ]
+ },
+ {
+  "quem": "malu",
+  "frase": "Se o carrinho laranja ainda aparecer aqui embaixo, ainda tem. Toca nele antes de sair do vídeo.",
+  "inicio": 80.904,
+  "fim": 86.105,
+  "palavras": [
+   {
+    "p": "Se",
+    "inicio": 80.904
+   },
+   {
+    "p": "o",
+    "inicio": 81.083
+   },
+   {
+    "p": "carrinho",
+    "inicio": 81.127
+   },
+   {
+    "p": "laranja",
+    "inicio": 81.473
+   },
+   {
+    "p": "ainda",
+    "inicio": 81.897
+   },
+   {
+    "p": "aparecer",
+    "inicio": 82.087
+   },
+   {
+    "p": "aqui",
+    "inicio": 82.466
+   },
+   {
+    "p": "embaixo,",
+    "inicio": 82.656
+   },
+   {
+    "p": "ainda",
+    "inicio": 83.27
+   },
+   {
+    "p": "tem.",
+    "inicio": 83.638
+   },
+   {
+    "p": "Toca",
+    "inicio": 84.196
+   },
+   {
+    "p": "nele",
+    "inicio": 84.464
+   },
+   {
+    "p": "antes",
+    "inicio": 84.877
+   },
+   {
+    "p": "de",
+    "inicio": 85.212
+   },
+   {
+    "p": "sair",
+    "inicio": 85.301
+   },
+   {
+    "p": "do",
+    "inicio": 85.636
+   },
+   {
+    "p": "vídeo.",
+    "inicio": 85.748
+   }
+  ]
+ }
+]
