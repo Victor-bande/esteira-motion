@@ -1,0 +1,74 @@
+===== REF-S10-arvore-estrada
+[000.0-004.1] If you plant a tree beside an empty road, cars will steer right into it.
+[004.2-009.1] You see, the road runs dead straight for miles, and the only thing beside it is this one tree.
+[009.3-011.7] But somehow, somebody hits it every week.
+[011.9-015.7] So the town nails a giant flashing arrow to it so nobody can miss it.
+[015.8-017.0] Yet the crash is double.
+[017.2-019.6] The tow truck guy starts parking out there with a lawn chair,
+[019.8-021.6] and he's never made more money in his life.
+[021.8-024.3] Eventually, the sheriff drives out to see what's going on.
+[024.4-028.6] He goes 15 miles an hour with both hands on the wheel and slams right into it.
+[028.6-032.7] He climbs out furious, grabs an axe off the tow truck, and chops the thing down,
+[032.9-035.5] while the tow truck guy watches his whole business fall over.
+[035.7-040.0] The second his cruisers fixed, the sheriff drives back out to enjoy his nice empty road
+[040.0-041.8] and plows straight into the stump.
+[042.0-043.4] So how does this keep happening?
+[043.7-045.4] Well, it's called target fixation.
+[045.6-048.8] After miles of nothing, that tree sticks out like a lighthouse,
+[049.1-051.6] especially with a giant flashing arrow pointing at it,
+[051.7-054.5] so every driver's eyes lock onto it and won't let go.
+[054.7-057.8] And while they stare, their hands slowly turn the wheel toward it.
+[057.8-059.0] Even when it's just a stump.
+===== REF-S11-82-foguetes
+[000.0-005.6] He drilled 82 holes into the wood, because down the hill an army is marching straight for his fort,
+[005.7-009.3] and while everyone else sharpened swords, he's in the corner still drilling.
+[009.5-012.4] His commander asks, are we fighting them or grating cheese?
+[012.8-013.8] But it gets weirder.
+[014.0-018.2] He bolts the wood onto a cart, and into every hole goes something long and thin,
+[018.4-020.1] wrapped in paper, each with a string.
+[020.3-024.1] Then he twists all the strings into one rope nobody's allowed to touch.
+[024.2-028.5] One soldier reaches for it, and he slaps his hand so hard the whole fort hears it.
+[028.5-033.9] That night it pours, so he throws his coat over the cart and lies on top of it like a human umbrella.
+[034.2-036.3] One drop gets in there, and we're all dead.
+[036.6-039.9] The next morning, ladders slam against the walls, and the army charges.
+[040.3-044.7] Everyone screams at him to do something, but he just watches them get closer and closer,
+[044.8-047.8] until they're packed shoulder to shoulder, close enough to see their teeth.
+[048.1-050.4] That's when he rips off the coat and lights the rope.
+[050.6-054.3] The spark races down it and splits into 82 tiny flames,
+[054.3-057.3] and each one hits a tube of gunpowder strapped to an arrow,
+[057.5-059.6] turning every one of them into a rocket.
+[059.8-063.3] All 82 blast off the cart at once, flying every which way,
+[063.4-066.5] but with the army packed that tight, not a single one misses.
+===== REF-S12-trilhos-dilatacao
+[000.0-003.2] He saw gaps into a railroad every 39 feet.
+[003.4-008.4] You see, two companies are racing to build a railroad along a canyon so deep you can't see the bottom.
+[008.6-011.4] And whoever finishes first gets the whole country's business.
+[011.7-017.9] He's the youngest engineer on the job, and when his boss sees a finger-wide gap between every single rail, his face goes purple.
+[018.2-019.3] You're wrecking my railroad!
+[019.7-021.5] But he won't close a single one.
+[021.7-025.9] The other company lays their rails end-to-end, perfectly smooth and finishes first.
+[026.1-028.6] Their trains glide across the canyon without a sound.
+[028.6-035.7] While his go clickety-clack over every gap, the newspapers start calling it the clickety-clack line, and everyone switches to the quiet trains.
+[036.0-038.5] Then summer comes, and something weird happens.
+[038.8-040.0] His gaps start shrinking.
+[040.3-041.9] In May, you can fit a coin in them.
+[042.1-045.4] By July, barely a sheet of paper, and his boss is thrilled.
+[045.6-047.7] See? Even your gaps know you were wrong.
+[047.9-054.2] Meanwhile, on the perfect railroad, the rails have started groaning in the afternoon sun, pushing against each other like they want to get out.
+[054.4-057.8] On the hottest day anyone can remember, his gaps finally close.
+[057.8-064.9] Rail-touching rail, and halfway across the canyon, the perfect railroad kicks sideways like a snake, right as a train rolls onto it.
+===== REF-S13-jarro-terremoto
+[000.0-005.0] He put a bronze ball in a dragon's mouth and told the emperor, if this ever falls out, run!
+[005.3-010.0] The whole court burst out laughing. You see, there were eight dragons coiled around a giant
+[010.0-015.0] bronze jar, each holding a ball over a frog's open mouth. But the emperor had the biggest army
+[015.0-019.7] in the world and he wasn't about to run from a jar. Weeks later, a ball fell, but nothing
+[019.7-024.6] happened. Not even a ripple in the emperor's wine. Now they laughed even harder. The emperor
+[024.6-028.5] called it the world's most expensive toy and threw the inventor out of the city,
+[028.5-032.6] jar and all. So he dragged it up a hill outside the walls and lived there alone.
+[032.9-038.3] Then one night a ball dropped, then another, then all ate at once. He ran to the city gates,
+[038.3-043.3] screaming for everyone to get out. Hey, it's the toy guy. Did your frogs get hungry again?
+[043.5-047.4] The guards laughed him all the way back up the hill. The next morning, the palace was
+[047.4-052.2] a pile of rubble. Inside the jar hung a heavy pendulum, with a rod pointing at each dragon.
+[052.5-056.5] The slightest nudge and the pendulum swung into a rod, the rod snapped the dragon's
+[056.5-061.6] jaw open and the ball dropped. One ball meant a nudge from far away. All eight meant the biggest
+[061.6-064.8] earthquake the empire had ever seen was right underneath them.

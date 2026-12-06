@@ -14,3 +14,6 @@ Master prompt para o Claude produzir no Clippie (pago): pergunta tema/duração/
 - `MASTER-PROMPT-TS.md`: a versão adaptada (estrutura explicativo → produto como meio).
 - Bloco de personagem e de estilo da C01 (o bonequinho da Malu) e teste no Nano Banana.
 - Fluxo da máquina: roteiro → tabela de cenas com prompts → imagens (dono gera no Nano Banana/Flow ou automatizamos) → nosso render.
+
+## Biblioteca de estilo 3D (06/12)
+- `BIBLIOTECA-3D/`: análise quadro a quadro de 4 referências (REF-S10–S13) do estilo "boneco chapado em mundo 3D": personagens, expressões e como se movem, cenários e cores, objetos e efeitos, câmera, roteiro/ritmo, decupagem segundo a segundo. Começar por `BIBLIOTECA-3D/BIBLIOTECA.md`.
