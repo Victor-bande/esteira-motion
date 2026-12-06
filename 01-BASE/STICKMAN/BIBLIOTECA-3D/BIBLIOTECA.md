@@ -1,5 +1,5 @@
 # BIBLIOTECA · STICKMAN 3D ("bonequinho chapado em mundo 3D")
-v2 · 06/12/2026 (medição quadro a quadro + movimento) · orquestrador · fonte: 4 vídeos de referência que o dono mandou em 06/12 (REF-S10 a S13)
+v3 · 06/12/2026 (cérebro + biblioteca visual + motor 2D-em-3D) · orquestrador · fonte: 4 vídeos de referência que o dono mandou em 06/12 (REF-S10 a S13)
 
 > Estilo de **referência**, não de cópia. Os personagens, nomes e cenários destes vídeos são de outro canal: aqui guardamos a **gramática** (como se constrói), e os nossos personagens são criados do zero (ver `PERSONAGENS.md` › "Como fazer o nosso").
 
@@ -19,6 +19,9 @@ Formato de todas: **9:16**, 30 fps, 60–67 s, ~200–220 palavras por minuto (f
 ## Mapa da biblioteca
 | Arquivo | O que tem |
 |---|---|
+| **`CEREBRO.md`** | **1 página para criar: regra fixa 2D-em-3D, tradutor ideia→vídeo, números medidos, fluxo, checklist (skill `stickman-3d`)** |
+| **`BIBLIOTECA-VISUAL.html`** | **o catálogo visual com código de cada peça: elenco, expressões, bocas, poses, figurino, efeitos, curvas animadas, receitas, transições, assets, kits, look** |
+| `FLOW.md` | onde o Google Flow entra (fundo pintado, textura, placa) e o bloco fixo de prompt |
 | `PERSONAGENS.md` | anatomia do boneco, ficha de cada personagem (14), como diferenciar papéis, como fazer o nosso |
 | `EXPRESSOES.md` | kit de rosto (olhos, sobrancelhas, boca, extras) e **como as expressões se movem** quadro a quadro |
 | `CENARIOS.md` | os 19 ambientes, luz, hora do dia, paleta de cores por vídeo |
@@ -42,10 +45,15 @@ Formato de todas: **9:16**, 30 fps, 60–67 s, ~200–220 palavras por minuto (f
 9. **Legenda 1 palavra**, branca, negrito, contorno preto, centralizada a **70% da altura** (medido); acompanha a voz palavra por palavra.
 10. **Fecha com uma linha-soco** que volta ao começo ("Even when it's just a stump." · "not a single one misses.").
 
-## Como vira nosso (proposta · o dono decide)
+## Como vira nosso
+**Feito em 06/12:** motor `06-FERRAMENTAS/motor-3d/` (mundo 3D de verdade com texturas CC0, boneco 2D chapado, câmera nas curvas medidas, profundidade de campo, legenda a 70%) + vídeo teste em `06-FERRAMENTAS/motor-3d/teste/`. A proposta antiga abaixo (imagem gerada de fundo) ficou como alternativa (ver `FLOW.md`).
+
+### Proposta v1 (histórico)
 - O nosso motor atual (`06-FERRAMENTAS/motion-template/stickman/`) já faz o boneco 2D com poses e expressões. O que falta para este estilo é o **cenário 3D**: imagem de fundo por cena (Nano Banana/Flow, com bloco fixo de estilo de `CENARIOS.md`) + o nosso boneco por cima, com câmera em código (zoom/pan lento) e as transições de `CAMERA-MOVIMENTO.md`.
 - A estrutura de história (`ROTEIRO-RITMO.md`) encaixa no formato STICKMAN: a "explicação científica do fim" vira o **porquê do problema da persona**, e o produto entra como o meio (lei 6: indicação, não venda).
 - ⚠️ Não verificado: se há música de fundo ou só voz + efeitos (a análise aqui foi por imagem e transcrição; ouvir antes de decidir).
 
 ## Histórico
 - v1 · 06/12/2026 · criada a partir de REF-S10–S13.
+- v2 · 06/12/2026 · medição quadro a quadro (MOVIMENTO.md, medicoes/, curvas.json).
+- v3 · 06/12/2026 · CEREBRO.md, BIBLIOTECA-VISUAL.html, FLOW.md, motor-3d e vídeo teste.

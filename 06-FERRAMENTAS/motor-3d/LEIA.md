@@ -1,0 +1,49 @@
+# motor-3d · boneco 2D chapado em mundo 3D (three.js + Playwright)
+v1 · 06/12/2026 · orquestrador · regras do estilo: `01-BASE/STICKMAN/BIBLIOTECA-3D/CEREBRO.md`
+
+## Instalar (1 vez por máquina/sessão)
+```
+cd 06-FERRAMENTAS/motor-3d && npm install && python3 baixar_assets.py      # three.js + assets CC0 (~120 MB, fora do git)
+bash ../voz/instalar.sh                                                     # voz neural
+```
+Playwright e Chromium: os mesmos do `SETUP-WINDOWS.md`.
+
+## Comandos
+| Faz | Comando |
+|---|---|
+| Voz com elenco | `python3 voz_elenco.py falas.tsv <pasta> elenco.json` → `voz.wav` + `tempos.json` |
+| Quadros de conferência | `node render.js <pasta> <pasta>/q --quadros 0.5,3,6.2` |
+| Vídeo final | `node render.js <pasta> <pasta>/final.mp4 2` (2 = páginas em paralelo) |
+| Biblioteca visual | `node gera_catalogo.js` → `01-BASE/STICKMAN/BIBLIOTECA-3D/BIBLIOTECA-VISUAL.html` |
+
+## Arquivos
+| Arquivo | O que é |
+|---|---|
+| `motor.html` | a página que renderiza (1080×1920) + legenda |
+| `motor/nucleo.js` | render, profundidade de campo, cor (ACES + saturação + vinheta + grão), câmera por chaves, transições, legenda |
+| `motor/curvas.js` | as curvas do Editor de Curvas (lê `BIBLIOTECA-3D/curvas.json`) + `anima()` |
+| `motor/boneco.js` | o boneco 2D: EXPR (14), POSES (11), ROUPAS, CHAPEUS, CABELOS, BIGODES, PROPS, boca falando |
+| `motor/elenco.js` | o elenco fixo (Tonho, Juca, Lia, Malu, Zé, Peão, figurante) |
+| `motor/chapado.js` | a "folha de papel" 2D no mundo 3D (vira para a câmera, sombra no chão, branco puro) |
+| `motor/fx.js` | efeitos 2D em dois (abelha, brilho, coração) + `voo()` |
+| `motor/mundo.js` | céu (foto + HDR + sol), chão com relevo, grama viva com vento, modelos CC0, árvores de longe |
+| `motor/kits/fazenda.js` | girassol, canteiro, couve, abóbora, cerca (kit de tema: criar `futebol.js` etc. no mesmo molde) |
+| `assets.json` + `baixar_assets.py` | lista e download dos assets CC0 (Poly Haven) |
+| `voz_elenco.py` | narrador + personagens com vozes diferentes, tempo real de cada palavra |
+| `teste/` | o vídeo teste (cena modelo) |
+
+## A cena (`cena.js`) em 4 blocos
+```js
+export default async function (M) {
+  await M.mundo.ceu(M, 'kloofendal_48d_partly_cloudy_puresky', { solAz: 35 });   // 1. mundo
+  const tonho = new M.Boneco(M, M.ELENCO.tonho, [0, 0, 5]);                      // 2. elenco
+  tonho.em(M.reacao('riu'), { pose: 'riso', expr: 'riso', acao: 'riso' });       // 3. ações nas palavras
+  return { duracao: 10, falas: { viz: 'juca' }, planos: [                        // 4. planos nas curvas
+    { ini: 0, fov: 46, foco: 'alvo', abertura: 15, chaves: [ { t: 0, pos: [..], alvo: [..] }, { t: 1.4, pos: [..], alvo: [..], curva: 'ease_out' } ] },
+    { ini: 3.0, trans: 'dissolve', foco: 'juca', tremor: [{ t: 4.2, dur: 0.3, amp: 0.05 }], chaves: [...] } ] };
+}
+```
+Plano: `fov` (graus, vertical) · `foco` (`'alvo'`, nome do boneco ou metros) · `abertura` (px de desfoque no infinito: 14 normal, 20+ macro) · `trans` (`corte` · `dissolve` · `branco`) · `deriva` (padrão 0,05 = push de 5%/s depois da última chave; `false` desliga) · `sombra` (centro da sombra do sol) · `look` (`expo`, `sat`, `contraste`, `vinheta`, `balanco`, `tinta`). Chave: `t`, `pos`, `alvo`, `curva`, `fov`, `rol`, `orbita: true`.
+
+## Desempenho medido (nuvem, sem placa de vídeo)
+~3–6 s por quadro (9 milhões de triângulos, sombras, desfoque) → 10 s de vídeo ≈ 30 min. Árvores grandes sem sombra; grama ~150 mil lâminas. No PC com placa de vídeo: trocar `--use-angle=swiftshader` por nada no `render.js`.

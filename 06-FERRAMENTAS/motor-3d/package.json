@@ -1,0 +1,7 @@
+{
+  "name": "motor-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ESTEIRA MOTION · motor 2D-em-3D (boneco 2D chapado em cenário 3D) · three.js + Playwright",
+  "dependencies": { "three": "0.170.0" }
+}

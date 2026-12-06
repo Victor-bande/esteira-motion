@@ -1,0 +1,158 @@
+[
+ {
+  "quem": "narr",
+  "frase": "Seu Tonho plantou girassol em volta da horta inteira.",
+  "inicio": -0.02,
+  "fim": 2.696,
+  "palavras": [
+   {
+    "p": "Seu",
+    "inicio": -0.02
+   },
+   {
+    "p": "Tonho",
+    "inicio": 0.217
+   },
+   {
+    "p": "plantou",
+    "inicio": 0.53
+   },
+   {
+    "p": "girassol",
+    "inicio": 0.853
+   },
+   {
+    "p": "em",
+    "inicio": 1.499
+   },
+   {
+    "p": "volta",
+    "inicio": 1.596
+   },
+   {
+    "p": "da",
+    "inicio": 1.931
+   },
+   {
+    "p": "horta",
+    "inicio": 2.071
+   },
+   {
+    "p": "inteira.",
+    "inicio": 2.265
+   }
+  ]
+ },
+ {
+  "quem": "narr",
+  "frase": "O vizinho riu:",
+  "inicio": 3.008,
+  "fim": 4.053,
+  "palavras": [
+   {
+    "p": "O",
+    "inicio": 3.008
+   },
+   {
+    "p": "vizinho",
+    "inicio": 3.234
+   },
+   {
+    "p": "riu:",
+    "inicio": 3.676
+   }
+  ]
+ },
+ {
+  "quem": "viz",
+  "frase": "Vai vender flor, Tonho?",
+  "inicio": 4.194,
+  "fim": 5.544,
+  "palavras": [
+   {
+    "p": "Vai",
+    "inicio": 4.194
+   },
+   {
+    "p": "vender",
+    "inicio": 4.406
+   },
+   {
+    "p": "flor,",
+    "inicio": 4.74
+   },
+   {
+    "p": "Tonho?",
+    "inicio": 5.198
+   }
+  ]
+ },
+ {
+  "quem": "narr",
+  "frase": "Mas as abelhas vieram pelas flores...",
+  "inicio": 5.722,
+  "fim": 7.457,
+  "palavras": [
+   {
+    "p": "Mas",
+    "inicio": 5.722
+   },
+   {
+    "p": "as",
+    "inicio": 5.851
+   },
+   {
+    "p": "abelhas",
+    "inicio": 5.948
+   },
+   {
+    "p": "vieram",
+    "inicio": 6.498
+   },
+   {
+    "p": "pelas",
+    "inicio": 6.854
+   },
+   {
+    "p": "flores...",
+    "inicio": 7.08
+   }
+  ]
+ },
+ {
+  "quem": "narr",
+  "frase": "e a horta dele nunca deu tanto.",
+  "inicio": 7.673,
+  "fim": 9.213,
+  "palavras": [
+   {
+    "p": "e",
+    "inicio": 7.673
+   },
+   {
+    "p": "a",
+    "inicio": 7.737
+   },
+   {
+    "p": "horta",
+    "inicio": 7.834
+   },
+   {
+    "p": "dele",
+    "inicio": 8.114
+   },
+   {
+    "p": "nunca",
+    "inicio": 8.308
+   },
+   {
+    "p": "deu",
+    "inicio": 8.718
+   },
+   {
+    "p": "tanto.",
+    "inicio": 8.869
+   }
+  ]
+ }
+]

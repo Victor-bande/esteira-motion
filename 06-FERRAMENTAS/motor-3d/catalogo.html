@@ -1,0 +1,44 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Biblioteca visual · estilo 2D-em-3D · ESTEIRA MOTION</title>
+<style>
+@font-face { font-family: 'Montserrat'; src: url('fontes/Montserrat-800.woff2') format('woff2'); font-weight: 800; }
+:root { --fundo: #f4f1ea; --cartao: #fff; --tinta: #1d1d1f; --suave: #6b6b70; --linha: #e3ded3; --acento: #2f6fd6; }
+* { box-sizing: border-box; } body { margin: 0; font: 15px/1.45 system-ui, -apple-system, 'Segoe UI', sans-serif; color: var(--tinta); background: var(--fundo); }
+header { padding: 28px 18px 10px; max-width: 1100px; margin: auto; } h1 { font: 800 26px/1.15 'Montserrat', system-ui; margin: 0 0 6px; }
+h2 { font: 800 19px/1.2 'Montserrat', system-ui; margin: 34px 0 4px; } .sub { color: var(--suave); margin: 0 0 12px; }
+main { max-width: 1100px; margin: auto; padding: 0 18px 60px; }
+.regra { background: #1d1d1f; color: #fff; border-radius: 14px; padding: 14px 16px; margin: 14px 0; } .regra b { color: #ffd84a; }
+.grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; } .grade.larga { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.c { background: var(--cartao); border: 1px solid var(--linha); border-radius: 12px; padding: 8px; display: flex; flex-direction: column; gap: 4px; }
+.c canvas, .c img { width: 100%; height: auto; display: block; border-radius: 8px; background: linear-gradient(#cfe3f5, #eaf2e0); }
+.c img.foto { background: #222; } code { font: 12.5px/1.3 ui-monospace, 'SFMono-Regular', Consolas, monospace; background: #eef1f6; padding: 1px 5px; border-radius: 5px; word-break: break-word; }
+.n { font-weight: 700; } .d { color: var(--suave); font-size: 13px; }
+.curva { display: grid; grid-template-columns: 130px 1fr; gap: 10px; align-items: center; } .curva svg { width: 130px; height: 100px; background: #fafaf7; border-radius: 8px; }
+.trilho { position: relative; height: 18px; background: #eef1f6; border-radius: 9px; margin-top: 6px; } .bola { position: absolute; top: 2px; left: 0; width: 14px; height: 14px; border-radius: 7px; background: var(--acento); animation: anda 2s infinite; }
+@keyframes anda { 0%, 10% { left: 0; } 80%, 100% { left: calc(100% - 14px); } }
+.janela { width: 100%; aspect-ratio: 9/16; overflow: hidden; border-radius: 8px; background: #222; } .janela img { width: 100%; height: 100%; object-fit: cover; animation: zoom 2.4s infinite; transform-origin: 50% 45%; }
+@keyframes zoom { 0%, 8% { transform: scale(1); } 75%, 100% { transform: scale(1.22); } }
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; font-size: 14px; } td, th { border-bottom: 1px solid var(--linha); padding: 7px 8px; text-align: left; vertical-align: top; } th { background: #f0ece2; }
+nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; } nav a { font-size: 13px; background: #fff; border: 1px solid var(--linha); border-radius: 20px; padding: 4px 10px; color: var(--tinta); text-decoration: none; }
+</style>
+<script type="importmap">{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }</script>
+</head><body>
+<header><h1>Biblioteca visual · estilo 2D-em-3D</h1>
+<p class="sub">ESTEIRA MOTION · v1 · 06/12/2026 · cada peça tem um <b>código</b>: é ele que o roteiro e a IA usam (<code>expr: 'riso'</code>, <code>pose: 'aponta'</code>, <code>curva: 'freio_longo'</code>). Nada se desenha do zero: monta-se com estas peças.</p>
+<nav id="nav"></nav></header>
+<main>
+<div class="regra"><b>Regra fixa do estilo:</b> personagem <b>2D chapado</b> (cabeça branca, contorno preto grosso, corpo = roupa, braços e pernas de palito) <b>dentro de um mundo 3D</b> com textura real, luz de sol, profundidade de campo e câmera que nunca para (um movimento a cada 1,7 s, nas curvas medidas). Qualquer tema (futebol, horta, saúde, cozinha) entra trocando só o <b>kit do mundo</b> e o <b>figurino</b>.</div>
+<section id="s-elenco"><h2>1. Elenco fixo</h2><p class="sub">Arquivo: <code>06-FERRAMENTAS/motor-3d/motor/elenco.js</code> · uso: <code>new M.Boneco(M, M.ELENCO.tonho, [x, 0, z])</code></p><div class="grade" id="elenco"></div></section>
+<section id="s-expr"><h2>2. Expressões (trocam secas, 1 quadro, 2–4 quadros depois da palavra)</h2><p class="sub">uso: <code>boneco.em(M.reacao('riu'), { expr: 'riso' })</code> · <code>M.reacao(palavra)</code> já soma os 3 quadros medidos.</p><div class="grade" id="expr"></div></section>
+<section id="s-boca"><h2>3. Boca falando (troca a cada 3–4 quadros, fecha nas pausas)</h2><p class="sub">Automático: <code>falas: { viz: 'juca' }</code> liga a voz "viz" à boca do Juca.</p><div class="grade" id="boca"></div></section>
+<section id="s-pose"><h2>4. Poses (troca seca)</h2><p class="sub">uso: <code>{ pose: 'aponta' }</code> · ações contínuas: <code>{ acao: 'riso' }</code> (pula em ciclo de 5 quadros) · <code>{ acao: 'pulinho' }</code></p><div class="grade" id="pose"></div></section>
+<section id="s-fig"><h2>5. Figurino (a identidade do personagem)</h2><p class="sub">Roupas, chapéus, cabelos, bigode, óculos e cílios. Personagem novo = trocar 2–3 peças de uma ficha do elenco.</p><div class="grade" id="fig"></div></section>
+<section id="s-fx"><h2>6. Efeitos 2D (animados "em dois" = troca a cada 2 quadros)</h2><p class="sub">uso: <code>new M.Efeito(M, 'abelha', { caminho: M.voo(de, para, t0, dur), vida: [t0, t1], tam: 0.16 })</code></p><div class="grade" id="fx"></div></section>
+<section id="s-curvas"><h2>7. Curvas de movimento (Editor de Curvas do dono × o que foi medido nos virais)</h2><p class="sub">Gráfico = posição no tempo; tracejado = velocidade. A bolinha e a janela andam na curva de verdade. uso: <code>{ t: 2.9, pos: [...], alvo: [...], curva: 'freio_longo' }</code></p><div class="grade larga" id="curvas"></div></section>
+<section id="s-receitas"><h2>8. Receitas de plano (batida da história → câmera)</h2><table id="receitas"></table></section>
+<section id="s-trans"><h2>9. Transições (contadas quadro a quadro)</h2><table id="trans"></table></section>
+<section id="s-mundo"><h2>10. Mundo 3D · assets CC0 (Poly Haven, uso livre)</h2><p class="sub">Lista e download: <code>assets.json</code> + <code>python3 baixar_assets.py</code> · uso: <code>await mundo.poe(M, 'boulder_01', [x, 0, z])</code></p><div class="grade" id="assets"></div></section>
+<section id="s-kit"><h2>11. Kits por tema (peças prontas)</h2><table id="kits"></table><div class="grade larga" id="cenas" style="margin-top:10px"></div></section>
+<section id="s-look"><h2>12. Look: cor, luz e textura (medido nos 4 virais → padrão do motor)</h2><table id="look"></table></section>
+</main>
+<script type="module" src="catalogo/catalogo.js"></script></body></html>

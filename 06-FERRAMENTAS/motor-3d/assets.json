@@ -1,0 +1,17 @@
+{
+  "_": "v1 · 06/12/2026 · motor-3d · assets CC0 da Poly Haven (polyhaven.com, licença CC0: uso livre, inclusive comercial, sem crédito obrigatório). Baixar com: python3 baixar_assets.py (vai para assets/, fora do git). Para crescer a biblioteca: acrescente o id aqui e rode de novo.",
+  "ceus":     { "kloofendal_48d_partly_cloudy_puresky": "manhã de céu azul com nuvens (padrão do estilo)",
+                "qwantani_mid_morning_puresky": "meio da manhã, céu limpo",
+                "farm_field_puresky": "campo aberto, céu de fim de tarde" },
+  "texturas": { "grass_path_2": "terra com grama rala (chão base)",
+                "aerial_grass_rock": "grama vista do alto (drone)",
+                "brown_mud_02": "terra de horta, canteiro",
+                "forest_ground_04": "terra batida, caminho",
+                "brown_planks_07": "madeira velha (cerca, celeiro, caixote)" },
+  "modelos":  { "island_tree_02": "árvore média de copa cheia",
+                "shrub_02": "arbusto", "shrub_04": "arbusto 2",
+                "grass_medium_01": "tufo de grama alto", "grass_medium_02": "tufo de grama baixo",
+                "boulder_01": "pedra grande", "rock_moss_set_01": "pedras com musgo",
+                "flower_gazania": "flor laranja", "dandelion_01": "dente-de-leão",
+                "tree_stump_01": "toco", "wooden_crate_01": "caixote de madeira", "fern_02": "samambaia" }
+}

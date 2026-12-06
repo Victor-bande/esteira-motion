@@ -1,0 +1,12 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>motor-3d · ESTEIRA MOTION</title>
+<style>
+@font-face { font-family: 'Montserrat'; src: url('fontes/Montserrat-800.woff2') format('woff2'); font-weight: 800; }
+html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+#gl { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+/* legenda medida nos virais: 1 palavra, branca, contorno preto, centro a 70,3% da altura (y≈1350), fonte ≈ 74–76 px */
+#leg { position: absolute; left: 40px; width: 1000px; top: 1350px; transform: translateY(-50%); text-align: center; font: 800 76px/1.05 'Montserrat', sans-serif;
+  color: #fff; -webkit-text-stroke: 9px #111; paint-order: stroke fill; text-shadow: 0 6px 10px rgba(0,0,0,.45); letter-spacing: -0.5px; }
+</style>
+<script type="importmap">{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }</script>
+</head><body><canvas id="gl" width="1080" height="1920"></canvas><div id="leg"></div>
+<script type="module" src="motor/nucleo.js"></script></body></html>
