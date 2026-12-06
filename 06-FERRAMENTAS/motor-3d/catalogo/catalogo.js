@@ -1,6 +1,7 @@
 // catalogo.js · v1 · 06/12/2026 · monta a biblioteca visual com as MESMAS peças do motor (o que se vê aqui é o que sai no vídeo)
 import { desenha, EXPR, POSES, ROUPAS, CHAPEUS, CABELOS, CABELOS_TRAS, PROPS } from '../motor/boneco.js';
 import { DESENHOS } from '../motor/fx.js';
+import { marreco, QUADROS_MARRECO } from '../motor/bando.js';
 import { ELENCO } from '../motor/elenco.js';
 const $ = id => document.getElementById(id), N = { 'expr': 'Expressões', 'pose': 'Poses', 'elenco': 'Elenco', 'curvas': 'Curvas', 'receitas': 'Receitas', 'mundo': 'Mundo 3D', 'look': 'Look' };
 const BASE = { nome: 'base', roupa: 'lisa', cor: '#7FA7D9' };
@@ -31,7 +32,11 @@ cartao('fig', boneco({ ...BASE, bigode: 'grosso' }, {}, ROSTO, 200), 'bigode <co
 cartao('fig', boneco({ ...BASE, oculos: true, cilios: true }, {}, ROSTO, 200), '<code>oculos: true</code> · <code>cilios: true</code>', 'especialista · personagem feminina');
 for (const k of Object.keys(PROPS)) cartao('fig', boneco(BASE, { pose: 'segura', prop: k }, [540, 760, 420, 420], 200), `prop <code>${k}</code>`, 'na mão direita');
 // 6. efeitos (cada quadro "em dois")
-for (const [k, q] of [['abelha', 2], ['brilho', 4], ['coracao', 3]]) for (let i = 0; i < q; i++) { const c = document.createElement('canvas'); c.width = c.height = 128; DESENHOS[k](c.getContext('2d'), i); cartao('fx', c, `<code>${k}</code> · quadro ${i + 1}`, i ? '' : (k === 'abelha' ? 'asa bate em 2 quadros' : k === 'brilho' ? 'pop de 0,27 s quando algo aparece' : 'sobe e some')); }
+const USO_FX = { abelha: 'asa bate em 2 quadros', brilho: 'pop de 0,27 s quando algo aparece', coracao: 'sobe e some', inseto: 'bicho voando (asa em 2 quadros)', nevoa: 'veneno/fumaça: cresce e some', coco: 'cocô com cheirinho (2 quadros)', anel: 'onda na água (deitado: true)' };
+for (const [k, q] of [['abelha', 2], ['brilho', 4], ['coracao', 3], ['inseto', 2], ['nevoa', 4], ['coco', 2], ['anel', 4]]) for (let i = 0; i < q; i++) { const c = document.createElement('canvas'); c.width = c.height = 128; const f = k === 'nevoa' || k === 'anel' ? i * 2 : i; DESENHOS[k](c.getContext('2d'), f); cartao('fx', c, `<code>${k}</code> · quadro ${f + 1}`, i ? '' : USO_FX[k]); }
+// 6b. bando (bichos em quantidade, quadros compartilhados)
+const USO_PATO = { anda1: 'andando (passo 1)', anda2: 'andando (passo 2)', bica: 'bicando o chão/mato', alerta: 'cabeça para cima + "!"', nada1: 'nadando (balanço 1)', nada2: 'nadando (balanço 2)', corre1: 'correndo, asas abertas', corre2: 'correndo (2)', feliz: 'feliz, olho fechado', mergulha: 'rabo para cima, cabeça na água' };
+for (const q of QUADROS_MARRECO) { const c = document.createElement('canvas'); c.width = 256; c.height = 320; marreco(c.getContext('2d'), q); c.style.width = '128px'; cartao('bando', c, `<code>${q}</code>`, USO_PATO[q]); }
 // 7. curvas
 const cj = await (await fetch('../../01-BASE/STICKMAN/BIBLIOTECA-3D/curvas.json')).json(), med = cj.medido_nos_virais.curvas_que_explicam;
 const bz = ([x1, y1, x2, y2]) => { const bx = t => 3 * (1 - t) ** 2 * t * x1 + 3 * (1 - t) * t * t * x2 + t ** 3, by = t => 3 * (1 - t) ** 2 * t * y1 + 3 * (1 - t) * t * t * y2 + t ** 3;
@@ -58,8 +63,10 @@ const man = await (await fetch('assets.json')).json();
 for (const g of ['ceus', 'texturas', 'modelos']) for (const [k, d] of Object.entries(man[g])) { const i = new Image(); i.src = `catalogo/thumbs/${k}.jpg`; i.className = 'foto'; cartao('assets', i, `<code>${k}</code>`, `${{ ceus: 'céu', texturas: 'textura', modelos: 'modelo' }[g]} · ${d}`); }
 // 11. kits
 $('kits').innerHTML = '<tr><th>Kit</th><th>Peças</th><th>Uso</th></tr>' + [['mundo (todos)', 'ceu · chao (com relevo) · grama viva · arvoresLonge · poe/espalha (modelos CC0) · colinas', "await mundo.ceu(M, 'kloofendal_48d_partly_cloudy_puresky', { solAz: 35 })"],
-  ['fazenda', 'girassol (nasce com passa_e_volta) · canteiro · couve (cresce) · abobora (nasce) · cerca', "F.girassol(M, [x, 0, z], { alt: 1.7, nasce: M.reacao('girassol') })"], ['próximos (criar quando o tema pedir)', 'futebol (campo, trave, bola, arquibancada) · cozinha · consultório · academia · cidade', 'um arquivo em motor/kits/']].map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td><code>${r[2]}</code></td></tr>`).join('');
-for (const [f, t] of [['cena-1', 'herói + muda na mão, câmera baixa, fundo desfocado'], ['cena-2', 'revelação aérea (freio longo)'], ['cena-3', 'cético rindo atrás da cerca (riso, ciclo de 5 quadros)'], ['cena-4', 'macro: abelhas (em dois) nos girassóis'], ['cena-5', 'horta cheia: abóboras nascem, cético chocado']]) {
+  ['fazenda', 'girassol (nasce com passa_e_volta) · canteiro · couve (cresce) · abobora (nasce) · cerca', "F.girassol(M, [x, 0, z], { alt: 1.7, nasce: M.reacao('girassol') })"],
+  ['arroz', 'agua (reflete o céu) · arrozal (cresce, doura, é comido do centro para fora) · taipa · retalho (estrada) · placa (texto pintado, nasce) · saco', "A.arrozal(M, { area: [x0, z0, x1, z1], cresce: 0.32, dourado: t => t > 53 ? 1 : 0 })"],
+  ['bando / enxame', 'Bando: 200+ marrecos com estado(i, t) · Enxame: nuvem de 16 mil insetos (centro, raio, vivos)', "new M.Bando(M, { n: 200, estado: (i, t) => ({ pos, quadro: 'nada1' }) })"], ['próximos (criar quando o tema pedir)', 'futebol (campo, trave, bola, arquibancada) · cozinha · consultório · academia · cidade', 'um arquivo em motor/kits/']].map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td><code>${r[2]}</code></td></tr>`).join('');
+for (const [f, t] of [['cena-1', 'herói + muda na mão, câmera baixa, fundo desfocado'], ['cena-2', 'revelação aérea (freio longo)'], ['cena-3', 'cético rindo atrás da cerca (riso, ciclo de 5 quadros)'], ['cena-4', 'macro: abelhas (em dois) nos girassóis'], ['cena-5', 'horta cheia: abóboras nascem, cético chocado'], ['cena-9', 'marrecos: a fila na taipa (Bando, anda/bica)'], ['cena-6', 'marrecos: 200 cabeças sobem juntas com "!" (estalo)'], ['cena-7', 'marrecos: clímax com o Enxame e o céu escuro (look animado)'], ['cena-8', 'marrecos: arrozal dourado (arrozal cresce + doura)']]) {
   const i = new Image(); i.src = `catalogo/${f}.jpg`; i.className = 'foto'; cartao('cenas', i, f, t); }
 // 12. look
 $('look').innerHTML = '<tr><th>Medida</th><th>Virais (média)</th><th>Motor (padrão)</th></tr>' + [['Brilho médio (L)', '46–49', 'exposição 1,0 + curva ACES'], ['Saturação', '0,28–0,49', 'sat 1,12 depois da curva'], ['Vinheta (centro − cantos)', '8–15%', 'vinheta 0,20'], ['Grão', 'quase zero (1,1–1,25)', 'grão 0,012'],

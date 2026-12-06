@@ -1,5 +1,5 @@
 # motor-3d · boneco 2D chapado em mundo 3D (three.js + Playwright)
-v1 · 06/12/2026 · orquestrador · regras do estilo: `01-BASE/STICKMAN/BIBLIOTECA-3D/CEREBRO.md`
+v2 · 06/12/2026 · orquestrador · regras do estilo: `01-BASE/STICKMAN/BIBLIOTECA-3D/CEREBRO.md`
 
 ## Instalar (1 vez por máquina/sessão)
 ```
@@ -25,12 +25,15 @@ Playwright e Chromium: os mesmos do `SETUP-WINDOWS.md`.
 | `motor/boneco.js` | o boneco 2D: EXPR (14), POSES (11), ROUPAS, CHAPEUS, CABELOS, BIGODES, PROPS, boca falando |
 | `motor/elenco.js` | o elenco fixo (Tonho, Juca, Lia, Malu, Zé, Peão, figurante) |
 | `motor/chapado.js` | a "folha de papel" 2D no mundo 3D (vira para a câmera, sombra no chão, branco puro) |
-| `motor/fx.js` | efeitos 2D em dois (abelha, brilho, coração) + `voo()` |
+| `motor/fx.js` | efeitos 2D em dois: abelha, inseto, brilho, coração, névoa (veneno), cocô, anel (onda na água, `deitado: true`) + `voo()` |
+| `motor/bando.js` | `Bando`: 200+ bichos 2D de uma vez (marreco: anda, bica, mergulha, nada, alerta com "!", corre, feliz), quadros compartilhados, vira pelo movimento ou `olha`/`rumo` · `Enxame`: nuvem de insetos (milhares de pontos, `vivos` some com eles) |
 | `motor/mundo.js` | céu (foto + HDR + sol), chão com relevo, grama viva com vento, modelos CC0, árvores de longe |
 | `motor/kits/fazenda.js` | girassol, canteiro, couve, abóbora, cerca (kit de tema: criar `futebol.js` etc. no mesmo molde) |
+| `motor/kits/arroz.js` | arrozal alagado: `agua` (reflete o céu), `arrozal` (cresce, doura, é comido do centro para fora), `taipa`, `retalho` (estrada), `placa` (texto pintado, pula do chão), `saco` |
 | `assets.json` + `baixar_assets.py` | lista e download dos assets CC0 (Poly Haven) |
 | `voz_elenco.py` | narrador + personagens com vozes diferentes, tempo real de cada palavra |
-| `teste/` | o vídeo teste (cena modelo) |
+| `teste/` | o vídeo teste (cena modelo, 10 s) |
+| `exemplos/marrecos/` | vídeo exemplo completo (60 s, 35 planos, 8 blocos): "Os 200 marrecos do Seu Tonho" — o molde para vídeo inteiro |
 
 ## A cena (`cena.js`) em 4 blocos
 ```js
@@ -43,7 +46,8 @@ export default async function (M) {
     { ini: 3.0, trans: 'dissolve', foco: 'juca', tremor: [{ t: 4.2, dur: 0.3, amp: 0.05 }], chaves: [...] } ] };
 }
 ```
-Plano: `fov` (graus, vertical) · `foco` (`'alvo'`, nome do boneco ou metros) · `abertura` (px de desfoque no infinito: 14 normal, 20+ macro) · `trans` (`corte` · `dissolve` · `branco`) · `deriva` (padrão 0,05 = push de 5%/s depois da última chave; `false` desliga) · `sombra` (centro da sombra do sol) · `look` (`expo`, `sat`, `contraste`, `vinheta`, `balanco`, `tinta`). Chave: `t`, `pos`, `alvo`, `curva`, `fov`, `rol`, `orbita: true`.
+Plano: `fov` (graus, vertical) · `foco` (`'alvo'`, nome do boneco ou metros) · `abertura` (px de desfoque no infinito: 14 normal, 20+ macro) · `trans` (`corte` · `dissolve` · `branco`) · `deriva` (padrão 0,05 = push de 5%/s depois da última chave; `false` desliga) · `sombra` (centro da sombra do sol) · `look` (`expo`, `sat`, `contraste`, `vinheta`, `balanco`, `tinta`, `ceu`, `sol`, `amb`; cada um fixo ou animado `[t0, t1, de, para]` — ex.: o céu escurecendo na virada). Chave: `t`, `pos`, `alvo`, `curva`, `fov`, `rol`, `orbita: true`.
+Boneco: `acao` = `riso` · `pulinho` · `nega` (balança a cabeça) · `treme`; `incl` inclina o corpo; PROPS `muda`, `veneno`, `saco`.
 
 ## Desempenho medido (nuvem, sem placa de vídeo)
-~3–6 s por quadro (9 milhões de triângulos, sombras, desfoque) → 10 s de vídeo ≈ 30 min. Árvores grandes sem sombra; grama ~150 mil lâminas. No PC com placa de vídeo: trocar `--use-angle=swiftshader` por nada no `render.js`.
+~3–6 s por quadro (9–13 milhões de triângulos, sombras, desfoque) → 10 s de vídeo ≈ 30 min com 1 página; 3 páginas em paralelo na nuvem (4 núcleos) ≈ 1,5 s/quadro. Árvores grandes sem sombra; grama ~150 mil lâminas. No PC com placa de vídeo: trocar `--use-angle=swiftshader` por nada no `render.js`.

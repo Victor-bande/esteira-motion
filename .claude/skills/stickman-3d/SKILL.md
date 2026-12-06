@@ -9,7 +9,7 @@ v1 · 06/12/2026 · orquestrador. **Regra fixa do dono: sempre personagem 2D cha
 
 ## Ler antes (e só isto)
 1. `01-BASE/STICKMAN/BIBLIOTECA-3D/CEREBRO.md` (1 página: tradutor ideia→vídeo, números medidos, fluxo, checklist).
-2. `06-FERRAMENTAS/motor-3d/teste/cena.js` (o modelo de cena: copiar e trocar só o conteúdo).
+2. O modelo de cena (copiar e trocar só o conteúdo): vídeo inteiro (~60 s, 8 blocos, 35 planos) = `06-FERRAMENTAS/motor-3d/exemplos/marrecos/cena.js`; trecho curto = `06-FERRAMENTAS/motor-3d/teste/cena.js`.
 Consultar sob demanda: `BIBLIOTECA-VISUAL.html` (códigos de expressão, pose, figurino, curvas, receitas), `MOVIMENTO.md` (curvas e receitas), `ROTEIRO-RITMO.md` (8 blocos), `06-FERRAMENTAS/motor-3d/LEIA.md` (API do motor).
 
 ## Como roda aqui

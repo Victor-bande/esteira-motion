@@ -40,9 +40,10 @@ export async function ceu(M, nome, { giro = 0, solAz = null, ganho = 1, luzAmb =
   s.mapSize.set(4096, 4096); s.bias = -0.0003; s.normalBias = 0.03; s.radius = 3; Object.assign(s.camera, { left: -30, right: 30, top: 30, bottom: -30, near: 1, far: 200 });
   M.cena.add(L, L.target); M.sol = L; M.solAlvo([0, 0, 0]);
   // cúpula com a foto do céu (desfaz a curva de tom para a foto sair igual)
+  M.u.ceu.value = ganho; M.solBase = sol; M.ambBase = luzAmb;
   const tex = await M.texLoader.loadAsync(`${A}ceus/${nome}/fundo.jpg`); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
   const mat = new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: true, fog: false,
-    uniforms: { mapa: { value: tex }, giro: { value: giro * Math.PI / 180 }, ganho: { value: ganho }, expo: M.u.expo, recorte: { value: 2304 / 4096 } },
+    uniforms: { mapa: { value: tex }, giro: { value: giro * Math.PI / 180 }, ganho: M.u.ceu, expo: M.u.expo, recorte: { value: 2304 / 4096 } },
     vertexShader: `varying vec3 vDir; void main(){ vDir = normalize((modelMatrix * vec4(position, 0.0)).xyz); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
     fragmentShader: ACES_INV + `uniform sampler2D mapa; uniform float giro, ganho, expo, recorte; varying vec3 vDir;
       void main(){ vec3 d = normalize(vDir); float c = cos(giro), s = sin(giro); d.xz = mat2(c, -s, s, c) * d.xz;
@@ -72,7 +73,7 @@ export function chao(M, nome, { tam = 1400, rep = 3.5, cor = '#ffffff', macro = 
   const m = new THREE.Mesh(g, mat); m.position.y = y; m.receiveShadow = true; M.cena.add(m); return m;
 }
 // ---------- grama viva (lâminas 3D com vento) ----------
-export function grama(M, { area = [-30, -30, 30, 30], dens = 40, alt = [0.22, 0.5], larg = 0.05, cores = ['#3f6f22', '#7fae35', '#a8c24a'], excluir = [], semente = 7, densFn = null, maxN = 400000 } = {}) {
+export function grama(M, { area = [-30, -30, 30, 30], dens = 40, alt = [0.22, 0.5], larg = 0.05, cores = ['#3f6f22', '#7fae35', '#a8c24a'], excluir = [], semente = 7, densFn = null, maxN = 400000, y = 0 } = {}) {
   const S = 4, pos = [], uv = [], idx = [];
   for (let i = 0; i <= S; i++) { const v = i / S, w = larg / 2 * (1 - Math.pow(v, 1.6)), z = 0.18 * v * v; pos.push(-w, v, z, w, v, z); uv.push(0, v, 1, v); }
   for (let i = 0; i < S; i++) { const a = i * 2; idx.push(a, a + 1, a + 2, a + 1, a + 3, a + 2); }
@@ -85,7 +86,7 @@ export function grama(M, { area = [-30, -30, 30, 30], dens = 40, alt = [0.22, 0.
     if (excluir.some(([a, b, c, d]) => x > a && x < c && z > b && z < d)) continue;
     if (densFn && r() > densFn(x, z)) continue;
     const pat = ruido2(x * 0.18, z * 0.18), h = alt[0] + (alt[1] - alt[0]) * (0.35 * r() + 0.65 * pat);
-    o.position.set(x, 0, z); o.rotation.set(0, r() * Math.PI * 2, 0); o.scale.set(0.8 + r() * 0.6, h, 1); o.updateMatrix(); mats.push(o.matrix.clone());
+    o.position.set(x, y, z); o.rotation.set(0, r() * Math.PI * 2, 0); o.scale.set(0.8 + r() * 0.6, h, 1); o.updateMatrix(); mats.push(o.matrix.clone());
     const k = Math.min(1.999, pat * 1.4 + r() * 0.6); tmp.copy(C[Math.floor(k)]).lerp(C[Math.floor(k) + 1] || C[Math.floor(k)], k % 1); cols.push(tmp.clone());
   }
   const mat = new THREE.MeshStandardMaterial({ roughness: 0.85, side: THREE.DoubleSide });

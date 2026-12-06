@@ -7,13 +7,15 @@ import { Boneco, EXPR, POSES } from './boneco.js';
 import { Efeito, voo } from './fx.js';
 import * as fazenda from './kits/fazenda.js';
 import { ELENCO } from './elenco.js';
+import { Bando, Enxame } from './bando.js';
+import * as arroz from './kits/arroz.js';
 const W = 1080, H = 1920, Q = new URLSearchParams(location.search);
 const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('gl'), antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
 renderer.setPixelRatio(1); renderer.setSize(W, H, false); renderer.outputColorSpace = THREE.LinearSRGBColorSpace; renderer.toneMapping = THREE.NoToneMapping;
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 const gerente = new THREE.LoadingManager();
-const M = window.M = { THREE, W, H, renderer, cena: new THREE.Scene(), texLoader: new THREE.TextureLoader(gerente), chapados: [], bonecos: {}, efeitos: [], animados: [],
-  u: { expo: { value: 1.0 }, tinta: { value: new THREE.Color(1, 1, 1) }, tempo: { value: 0 } }, mundo, fazenda, Boneco, Efeito, voo, anima, curva, EXPR, POSES, ELENCO };
+const M = window.M = { THREE, W, H, renderer, cena: new THREE.Scene(), texLoader: new THREE.TextureLoader(gerente), chapados: [], bonecos: {}, efeitos: [], animados: [], bandos: [],
+  u: { expo: { value: 1.0 }, tinta: { value: new THREE.Color(1, 1, 1) }, tempo: { value: 0 }, ceu: { value: 1 } }, mundo, fazenda, Boneco, Efeito, voo, anima, curva, EXPR, POSES, ELENCO, Bando, Enxame, arroz };
 M.solAlvo = p => { M.sol.target.position.set(...p); M.sol.position.copy(M.sol.target.position).addScaledVector(M.solDir, 90); M.sol.target.updateMatrixWorld(); };
 const cam = new THREE.PerspectiveCamera(50, W / H, 0.05, 4000); M.cam = cam;
 // ---------- alvos de render ----------
@@ -73,11 +75,16 @@ function poeCamera(pl, t) { const c = avaliaCamera(pl, t); cam.position.copy(c.p
 // ---------- uma vista = render 3D + profundidade + cor ----------
 function vista(pl, t, destino) {
   const c = poeCamera(pl, t);
-  for (const ch of M.chapados) ch.vira(cam); for (const e of M.efeitos) e.atualiza(t, cam);
-  const lk = pl.look || {}, fo = pl.foco;
+  for (const e of M.efeitos) e.atualiza(t, cam); for (const ch of M.chapados) ch.vira(cam);   // posição antes de virar para a lente
+  const lk = pl.look || {}, fo = pl.foco, cor = new THREE.Color(), cor2 = new THREE.Color();
+  // valor do look: número/cor fixos, ou [t0, t1, de, para] animado (easy_ease) dentro do plano
+  const L = (k) => { const v = lk[k] ?? M.look[k]; if (!Array.isArray(v)) return v; const u = curva('easy_ease')(Math.min(1, Math.max(0, (t - v[0]) / (v[1] - v[0]))));
+    return typeof v[2] === 'number' ? v[2] + (v[3] - v[2]) * u : '#' + cor.set(v[2]).lerp(cor2.set(v[3]), u).getHexString(); };
   U.foco.value = typeof fo === 'number' ? fo : typeof fo === 'string' && M.bonecos[fo] ? cam.position.distanceTo(M.bonecos[fo].c.mesh.position.clone().add(new THREE.Vector3(0, 1.1, 0))) : c.pos.distanceTo(c.alvo);
-  U.abertura.value = pl.abertura ?? 14; U.sat.value = lk.sat ?? M.look.sat; U.contraste.value = lk.contraste ?? M.look.contraste; U.vinheta.value = lk.vinheta ?? M.look.vinheta;
-  M.u.expo.value = lk.expo ?? M.look.expo; U.balanco.value.set(lk.balanco ?? M.look.balanco); M.u.tinta.value.set(lk.tinta ?? M.look.tinta);
+  U.abertura.value = pl.abertura ?? 14; U.sat.value = L('sat'); U.contraste.value = L('contraste'); U.vinheta.value = L('vinheta');
+  M.u.expo.value = L('expo'); U.balanco.value.set(L('balanco')); M.u.tinta.value.set(L('tinta')); M.u.ceu.value = L('ceu'); if (M.cena.fog && M.corHorizonte) M.cena.fog.color.copy(M.corHorizonte).multiplyScalar(L('ceu'));
+  if (M.sol) M.sol.intensity = M.solBase * L('sol'); M.cena.environmentIntensity = M.ambBase * L('amb');
+  for (const b of M.bandos) b.atualiza(t, cam);
   if (M.sol && pl.sombra) M.solAlvo(pl.sombra);
   renderer.setRenderTarget(rtCena); renderer.render(M.cena, cam); passa(matDOF, rtMeia); passa(matCor, destino);
 }
@@ -101,7 +108,7 @@ let R = null;
 window.iniciar = async () => {
   await carregaCurvas('../../01-BASE/STICKMAN/BIBLIOTECA-3D/curvas.json');
   const tempos = await (await fetch(Q.get('tempos'))).json(); montaLegenda(tempos); M.tempos = tempos;
-  M.look = { expo: 1.0, sat: 1.0, contraste: 1.04, vinheta: 0.14, balanco: '#ffffff', tinta: '#ffffff' };   // calibrado: medição do teste × virais (06/12)
+  M.look = { expo: 1.0, sat: 1.0, contraste: 1.04, vinheta: 0.14, balanco: '#ffffff', tinta: '#ffffff', ceu: 1, sol: 1, amb: 1 };   // calibrado: medição do teste × virais (06/12)
   const mod = await import('./../' + Q.get('cena')); R = await mod.default(M);
   R.planos.sort((a, b) => a.ini - b.ini); for (let i = 0; i < R.planos.length; i++) R.planos[i].fim = R.planos[i + 1] ? R.planos[i + 1].ini : R.duracao;
   for (const [quem, b] of Object.entries(R.falas || {})) for (const f of tempos.filter(x => x.quem === quem)) M.bonecos[b].fala(f.inicio, f.fim, f.palavras);

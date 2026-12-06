@@ -29,6 +29,7 @@ export class Chapado {
   }
   set opac(v) { this.mesh.material.uniforms.opac.value = v; this.mesh.visible = v > 0.01; }
   vira(cam) {  // de frente para a câmera
+    if (this.girar === 'deitado') { this.mesh.rotation.set(-Math.PI / 2, 0, 0); return; }
     if (this.girar !== 'camera') return; const p = this.mesh.position;
     this.mesh.rotation.y = Math.atan2(cam.position.x - p.x, cam.position.z - p.z);
   }

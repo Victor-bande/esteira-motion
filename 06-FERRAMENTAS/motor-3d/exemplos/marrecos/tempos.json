@@ -1,0 +1,838 @@
+[
+ {
+  "quem": "narr",
+  "frase": "Seu Tonho soltou duzentos marrecos dentro da própria plantação de arroz.",
+  "inicio": -0.019,
+  "fim": 3.591,
+  "palavras": [
+   {
+    "p": "Seu",
+    "inicio": -0.019
+   },
+   {
+    "p": "Tonho",
+    "inicio": 0.218
+   },
+   {
+    "p": "soltou",
+    "inicio": 0.563
+   },
+   {
+    "p": "duzentos",
+    "inicio": 0.929
+   },
+   {
+    "p": "marrecos",
+    "inicio": 1.404
+   },
+   {
+    "p": "dentro",
+    "inicio": 1.899
+   },
+   {
+    "p": "da",
+    "inicio": 2.201
+   },
+   {
+    "p": "própria",
+    "inicio": 2.298
+   },
+   {
+    "p": "plantação",
+    "inicio": 2.675
+   },
+   {
+    "p": "de",
+    "inicio": 3.128
+   },
+   {
+    "p": "arroz.",
+    "inicio": 3.182
+   }
+  ]
+ },
+ {
+  "quem": "narr",
+  "frase": "De propósito.",
+  "inicio": 3.904,
+  "fim": 4.83,
+  "palavras": [
+   {
+    "p": "De",
+    "inicio": 3.904
+   },
+   {
+    "p": "propósito.",
+    "inicio": 4.098
+   }
+  ]
+ },
+ {
+  "quem": "narr",
+  "frase": "Sabe por quê? A safra do ano inteiro estava ali. Se desse errado, ele perdia a fazenda.",
+  "inicio": 5.132,
+  "fim": 10.509,
+  "palavras": [
+   {
+    "p": "Sabe",
+    "inicio": 5.132
+   },
+   {
+    "p": "por",
+    "inicio": 5.477
+   },
+   {
+    "p": "quê?",
+    "inicio": 5.628
+   },
+   {
+    "p": "A",
+    "inicio": 6.179
+   },
+   {
+    "p": "safra",
+    "inicio": 6.297
+   },
+   {
+    "p": "do",
+    "inicio": 6.75
+   },
+   {
+    "p": "ano",
+    "inicio": 6.89
+   },
+   {
+    "p": "inteiro",
+    "inicio": 7.019
+   },
+   {
+    "p": "estava",
+    "inicio": 7.44
+   },
+   {
+    "p": "ali.",
+    "inicio": 7.806
+   },
+   {
+    "p": "Se",
+    "inicio": 8.354
+   },
+   {
+    "p": "desse",
+    "inicio": 8.548
+   },
+   {
+    "p": "errado,",
+    "inicio": 8.807
+   },
+   {
+    "p": "ele",
+    "inicio": 9.399
+   },
+   {
+    "p": "perdia",
+    "inicio": 9.529
+   },
+   {
+    "p": "a",
+    "inicio": 9.97
+   },
+   {
+    "p": "fazenda.",
+    "inicio": 10.003
+   }
+  ]
+ },
+ {
+  "quem": "narr",
+  "frase": "O vizinho, Juca, quase caiu da cerca de tanto rir:",
+  "inicio": 10.802,
+  "fim": 13.873,
+  "palavras": [
+   {
+    "p": "O",
+    "inicio": 10.802
+   },
+   {
+    "p": "vizinho,",
+    "inicio": 10.899
+   },
+   {
+    "p": "Juca,",
+    "inicio": 11.599
+   },
+   {
+    "p": "quase",
+    "inicio": 12.16
+   },
+   {
+    "p": "caiu",
+    "inicio": 12.429
+   },
+   {
+    "p": "da",
+    "inicio": 12.741
+   },
+   {
+    "p": "cerca",
+    "inicio": 12.86
+   },
+   {
+    "p": "de",
+    "inicio": 13.162
+   },
+   {
+    "p": "tanto",
+    "inicio": 13.291
+   },
+   {
+    "p": "rir:",
+    "inicio": 13.625
+   }
+  ]
+ },
+ {
+  "quem": "viz",
+  "frase": "Vai colher arroz ou pato assado?",
+  "inicio": 14.068,
+  "fim": 15.731,
+  "palavras": [
+   {
+    "p": "Vai",
+    "inicio": 14.068
+   },
+   {
+    "p": "colher",
+    "inicio": 14.291
+   },
+   {
+    "p": "arroz",
+    "inicio": 14.581
+   },
+   {
+    "p": "ou",
+    "inicio": 14.871
+   },
+   {
+    "p": "pato",
+    "inicio": 15.072
+   },
+   {
+    "p": "assado?",
+    "inicio": 15.34
+   }
+  ]
+ },
+ {
+  "quem": "narr",
+  "frase": "Juca jogava veneno na plantação dele toda semana. Seu Tonho? Nem uma gota.",
+  "inicio": 15.921,
+  "fim": 20.835,
+  "palavras": [
+   {
+    "p": "Juca",
+    "inicio": 15.921
+   },
+   {
+    "p": "jogava",
+    "inicio": 16.352
+   },
+   {
+    "p": "veneno",
+    "inicio": 16.718
+   },
+   {
+    "p": "na",
+    "inicio": 17.128
+   },
+   {
+    "p": "plantação",
+    "inicio": 17.246
+   },
+   {
+    "p": "dele",
+    "inicio": 17.71
+   },
+   {
+    "p": "toda",
+    "inicio": 17.947
+   },
+   {
+    "p": "semana.",
+    "inicio": 18.27
+   },
+   {
+    "p": "Seu",
+    "inicio": 19.012
+   },
+   {
+    "p": "Tonho?",
+    "inicio": 19.292
+   },
+   {
+    "p": "Nem",
+    "inicio": 20.005
+   },
+   {
+    "p": "uma",
+    "inicio": 20.274
+   },
+   {
+    "p": "gota.",
+    "inicio": 20.457
+   }
+  ]
+ },
+ {
+  "quem": "narr",
+  "frase": "Os marrecos andavam em fila, comiam o mato e faziam cocô em tudo.",
+  "inicio": 21.135,
+  "fim": 24.691,
+  "palavras": [
+   {
+    "p": "Os",
+    "inicio": 21.135
+   },
+   {
+    "p": "marrecos",
+    "inicio": 21.264
+   },
+   {
+    "p": "andavam",
+    "inicio": 21.749
+   },
+   {
+    "p": "em",
+    "inicio": 22.18
+   },
+   {
+    "p": "fila,",
+    "inicio": 22.234
+   },
+   {
+    "p": "comiam",
+    "inicio": 22.74
+   },
+   {
+    "p": "o",
+    "inicio": 23.107
+   },
+   {
+    "p": "mato",
+    "inicio": 23.128
+   },
+   {
+    "p": "e",
+    "inicio": 23.581
+   },
+   {
+    "p": "faziam",
+    "inicio": 23.624
+   },
+   {
+    "p": "cocô",
+    "inicio": 23.979
+   },
+   {
+    "p": "em",
+    "inicio": 24.238
+   },
+   {
+    "p": "tudo.",
+    "inicio": 24.357
+   }
+  ]
+ },
+ {
+  "quem": "narr",
+  "frase": "A cidade inteira vinha ver o fazendeiro dos patos. O Juca até pendurou uma placa:",
+  "inicio": 24.992,
+  "fim": 29.52,
+  "palavras": [
+   {
+    "p": "A",
+    "inicio": 24.992
+   },
+   {
+    "p": "cidade",
+    "inicio": 25.079
+   },
+   {
+    "p": "inteira",
+    "inicio": 25.499
+   },
+   {
+    "p": "vinha",
+    "inicio": 26.005
+   },
+   {
+    "p": "ver",
+    "inicio": 26.253
+   },
+   {
+    "p": "o",
+    "inicio": 26.393
+   },
+   {
+    "p": "fazendeiro",
+    "inicio": 26.415
+   },
+   {
+    "p": "dos",
+    "inicio": 26.997
+   },
+   {
+    "p": "patos.",
+    "inicio": 27.148
+   },
+   {
+    "p": "O",
+    "inicio": 27.904
+   },
+   {
+    "p": "Juca",
+    "inicio": 28.011
+   },
+   {
+    "p": "até",
+    "inicio": 28.421
+   },
+   {
+    "p": "pendurou",
+    "inicio": 28.582
+   },
+   {
+    "p": "uma",
+    "inicio": 28.992
+   },
+   {
+    "p": "placa:",
+    "inicio": 29.132
+   }
+  ]
+ },
+ {
+  "quem": "viz",
+  "frase": "Patolândia!",
+  "inicio": 29.684,
+  "fim": 30.431,
+  "palavras": [
+   {
+    "p": "Patolândia!",
+    "inicio": 29.684
+   }
+  ]
+ },
+ {
+  "quem": "narr",
+  "frase": "Até que, numa manhã, o céu escureceu.",
+  "inicio": 30.598,
+  "fim": 33.227,
+  "palavras": [
+   {
+    "p": "Até",
+    "inicio": 30.598
+   },
+   {
+    "p": "que,",
+    "inicio": 30.986
+   },
+   {
+    "p": "numa",
+    "inicio": 31.503
+   },
+   {
+    "p": "manhã,",
+    "inicio": 31.762
+   },
+   {
+    "p": "o",
+    "inicio": 32.343
+   },
+   {
+    "p": "céu",
+    "inicio": 32.376
+   },
+   {
+    "p": "escureceu.",
+    "inicio": 32.667
+   }
+  ]
+ },
+ {
+  "quem": "narr",
+  "frase": "Era uma nuvem de insetos. Ela desceu na plantação do Juca e comeu tudo.",
+  "inicio": 33.527,
+  "fim": 37.633,
+  "palavras": [
+   {
+    "p": "Era",
+    "inicio": 33.527
+   },
+   {
+    "p": "uma",
+    "inicio": 33.732
+   },
+   {
+    "p": "nuvem",
+    "inicio": 33.883
+   },
+   {
+    "p": "de",
+    "inicio": 34.271
+   },
+   {
+    "p": "insetos.",
+    "inicio": 34.346
+   },
+   {
+    "p": "Ela",
+    "inicio": 35.294
+   },
+   {
+    "p": "desceu",
+    "inicio": 35.542
+   },
+   {
+    "p": "na",
+    "inicio": 35.812
+   },
+   {
+    "p": "plantação",
+    "inicio": 35.909
+   },
+   {
+    "p": "do",
+    "inicio": 36.34
+   },
+   {
+    "p": "Juca",
+    "inicio": 36.426
+   },
+   {
+    "p": "e",
+    "inicio": 36.932
+   },
+   {
+    "p": "comeu",
+    "inicio": 37.008
+   },
+   {
+    "p": "tudo.",
+    "inicio": 37.288
+   }
+  ]
+ },
+ {
+  "quem": "narr",
+  "frase": "Depois, virou para a do Tonho. E duzentos marrecos levantaram a cabeça ao mesmo tempo.",
+  "inicio": 37.936,
+  "fim": 42.699,
+  "palavras": [
+   {
+    "p": "Depois,",
+    "inicio": 37.936
+   },
+   {
+    "p": "virou",
+    "inicio": 38.647
+   },
+   {
+    "p": "para",
+    "inicio": 39.003
+   },
+   {
+    "p": "a",
+    "inicio": 39.154
+   },
+   {
+    "p": "do",
+    "inicio": 39.165
+   },
+   {
+    "p": "Tonho.",
+    "inicio": 39.315
+   },
+   {
+    "p": "E",
+    "inicio": 39.93
+   },
+   {
+    "p": "duzentos",
+    "inicio": 40.005
+   },
+   {
+    "p": "marrecos",
+    "inicio": 40.425
+   },
+   {
+    "p": "levantaram",
+    "inicio": 40.91
+   },
+   {
+    "p": "a",
+    "inicio": 41.481
+   },
+   {
+    "p": "cabeça",
+    "inicio": 41.525
+   },
+   {
+    "p": "ao",
+    "inicio": 41.891
+   },
+   {
+    "p": "mesmo",
+    "inicio": 41.966
+   },
+   {
+    "p": "tempo.",
+    "inicio": 42.343
+   }
+  ]
+ },
+ {
+  "quem": "narr",
+  "frase": "Em dez minutos, não sobrou um inseto.",
+  "inicio": 42.99,
+  "fim": 45.134,
+  "palavras": [
+   {
+    "p": "Em",
+    "inicio": 42.99
+   },
+   {
+    "p": "dez",
+    "inicio": 43.141
+   },
+   {
+    "p": "minutos,",
+    "inicio": 43.378
+   },
+   {
+    "p": "não",
+    "inicio": 44.003
+   },
+   {
+    "p": "sobrou",
+    "inicio": 44.186
+   },
+   {
+    "p": "um",
+    "inicio": 44.563
+   },
+   {
+    "p": "inseto.",
+    "inicio": 44.639
+   }
+  ]
+ },
+ {
+  "quem": "narr",
+  "frase": "Isso tem nome: arroz com marreco. O marreco come o mato e os bichos, o cocô vira adubo, e as patas mexem a água o dia inteiro.",
+  "inicio": 45.434,
+  "fim": 52.527,
+  "palavras": [
+   {
+    "p": "Isso",
+    "inicio": 45.434
+   },
+   {
+    "p": "tem",
+    "inicio": 45.65
+   },
+   {
+    "p": "nome:",
+    "inicio": 45.779
+   },
+   {
+    "p": "arroz",
+    "inicio": 46.329
+   },
+   {
+    "p": "com",
+    "inicio": 46.695
+   },
+   {
+    "p": "marreco.",
+    "inicio": 46.857
+   },
+   {
+    "p": "O",
+    "inicio": 47.645
+   },
+   {
+    "p": "marreco",
+    "inicio": 47.721
+   },
+   {
+    "p": "come",
+    "inicio": 48.206
+   },
+   {
+    "p": "o",
+    "inicio": 48.389
+   },
+   {
+    "p": "mato",
+    "inicio": 48.41
+   },
+   {
+    "p": "e",
+    "inicio": 48.766
+   },
+   {
+    "p": "os",
+    "inicio": 48.831
+   },
+   {
+    "p": "bichos,",
+    "inicio": 48.917
+   },
+   {
+    "p": "o",
+    "inicio": 49.52
+   },
+   {
+    "p": "cocô",
+    "inicio": 49.574
+   },
+   {
+    "p": "vira",
+    "inicio": 49.854
+   },
+   {
+    "p": "adubo,",
+    "inicio": 50.048
+   },
+   {
+    "p": "e",
+    "inicio": 50.598
+   },
+   {
+    "p": "as",
+    "inicio": 50.652
+   },
+   {
+    "p": "patas",
+    "inicio": 50.792
+   },
+   {
+    "p": "mexem",
+    "inicio": 51.147
+   },
+   {
+    "p": "a",
+    "inicio": 51.514
+   },
+   {
+    "p": "água",
+    "inicio": 51.546
+   },
+   {
+    "p": "o",
+    "inicio": 51.891
+   },
+   {
+    "p": "dia",
+    "inicio": 51.956
+   },
+   {
+    "p": "inteiro.",
+    "inicio": 52.106
+   }
+  ]
+ },
+ {
+  "quem": "narr",
+  "frase": "No fim do ano, Seu Tonho vendeu o arroz mais caro da região.",
+  "inicio": 52.819,
+  "fim": 56.052,
+  "palavras": [
+   {
+    "p": "No",
+    "inicio": 52.819
+   },
+   {
+    "p": "fim",
+    "inicio": 52.949
+   },
+   {
+    "p": "do",
+    "inicio": 53.153
+   },
+   {
+    "p": "ano,",
+    "inicio": 53.294
+   },
+   {
+    "p": "Seu",
+    "inicio": 53.692
+   },
+   {
+    "p": "Tonho",
+    "inicio": 53.875
+   },
+   {
+    "p": "vendeu",
+    "inicio": 54.177
+   },
+   {
+    "p": "o",
+    "inicio": 54.511
+   },
+   {
+    "p": "arroz",
+    "inicio": 54.554
+   },
+   {
+    "p": "mais",
+    "inicio": 54.888
+   },
+   {
+    "p": "caro",
+    "inicio": 55.244
+   },
+   {
+    "p": "da",
+    "inicio": 55.535
+   },
+   {
+    "p": "região.",
+    "inicio": 55.621
+   }
+  ]
+ },
+ {
+  "quem": "narr",
+  "frase": "E o Juca? Comprou duzentos marrecos.",
+  "inicio": 56.341,
+  "fim": 58.904,
+  "palavras": [
+   {
+    "p": "E",
+    "inicio": 56.341
+   },
+   {
+    "p": "o",
+    "inicio": 56.438
+   },
+   {
+    "p": "Juca?",
+    "inicio": 56.514
+   },
+   {
+    "p": "Comprou",
+    "inicio": 57.277
+   },
+   {
+    "p": "duzentos",
+    "inicio": 57.73
+   },
+   {
+    "p": "marrecos.",
+    "inicio": 58.322
+   }
+  ]
+ }
+]

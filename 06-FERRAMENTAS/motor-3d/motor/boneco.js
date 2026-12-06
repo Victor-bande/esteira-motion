@@ -189,6 +189,12 @@ export function desenha(c, f, e) {
   c.restore(); c.restore();
 }
 export const PROPS = {
+  saco: (c, x, y) => { c.strokeStyle = PRETO; c.lineWidth = 7; c.fillStyle = '#D9C38F'; c.beginPath(); c.moveTo(x - 60, y + 40); c.quadraticCurveTo(x - 70, y - 70, x - 30, y - 105); c.lineTo(x + 30, y - 105);
+    c.quadraticCurveTo(x + 70, y - 70, x + 60, y + 40); c.closePath(); c.fill(); c.stroke(); c.beginPath(); c.moveTo(x - 30, y - 105); c.lineTo(x - 18, y - 130); c.lineTo(x + 18, y - 130); c.lineTo(x + 30, y - 105); c.fill(); c.stroke();
+    c.fillStyle = '#B3261E'; c.font = '800 30px Montserrat'; c.textAlign = 'center'; c.fillText('ARROZ', x, y - 20); },
+  veneno: (c, x, y) => { c.strokeStyle = PRETO; c.lineWidth = 7; c.fillStyle = '#5FB332'; c.beginPath(); c.roundRect(x - 34, y - 95, 68, 110, 14); c.fill(); c.stroke();
+    c.fillStyle = '#2B2B2B'; c.fillRect(x - 14, y - 125, 28, 32); c.strokeRect(x - 14, y - 125, 28, 32); c.fillStyle = '#fff'; c.beginPath(); c.arc(x, y - 48, 20, 0, 7); c.fill();
+    c.fillStyle = PRETO; c.beginPath(); c.arc(x - 7, y - 50, 5, 0, 7); c.arc(x + 7, y - 50, 5, 0, 7); c.fill(); c.fillRect(x - 8, y - 36, 16, 6); },
   muda: (c, x, y) => { linha(c, [[x, y], [x + 6, y - 120]], 10, '#3F8A2E'); c.strokeStyle = PRETO; c.lineWidth = 5;
     for (const [dx, rot] of [[-34, -0.6], [40, 0.6]]) { c.fillStyle = '#5DB34A'; elipse(c, x + 6 + dx, y - 85, 38, 17, rot); c.fill(); c.stroke(); }
     c.fillStyle = '#F6C21C'; elipse(c, x + 6, y - 128, 18, 18); c.fill(); c.stroke();
@@ -213,6 +219,8 @@ export class Boneco {
       e.boca = pal && t < fimPal ? FALA[Math.floor(ruido(k + this.f.nome.length) * FALA.length)] : 'reta'; }
     let dy = 0; if (e.acao === 'riso') dy = Math.abs(Math.sin(Math.PI * q / 5)) * 0.045;   // ciclo de 5 quadros (medido 4–6)
     if (e.acao === 'pulinho') dy = Math.abs(Math.sin(Math.PI * q / 8)) * 0.09;
+    if (e.acao === 'nega') e.cab = (Math.floor(q / 4) % 2 ? 9 : -9);
+    if (e.acao === 'treme') { e.cab = (q % 2 ? 4 : -4); dy = (q % 2) * 0.01; }
     const m = this.c.mesh; m.position.set(this.base[0], this.base[1] + dy, this.base[2]); m.scale.setScalar(e.escala); m.visible = e.visivel;
     const chave = JSON.stringify([e.pose, e.expr, e.olhar, e.extras, e.boca, e.olhos, e.prop, e.cab, e.incl]);
     this.c.redesenha(chave, c => desenha(c, this.f, e));

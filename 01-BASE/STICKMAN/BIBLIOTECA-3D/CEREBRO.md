@@ -28,7 +28,7 @@ Exemplos: **futebol** → campo + trave + bola (kit futebol a criar), Zé herói
 ## 4. Fluxo (cada vídeo = 1 pasta com falas.tsv + elenco.json + cena.js)
 1. Roteiro nos 8 blocos → `falas.tsv` (quem⟶frase) + `elenco.json` (voz de cada um).
 2. Voz: `python3 06-FERRAMENTAS/motor-3d/voz_elenco.py falas.tsv <pasta> elenco.json` → `voz.wav` + `tempos.json` (tempo real de cada palavra).
-3. Cena: copiar `06-FERRAMENTAS/motor-3d/teste/cena.js` e trocar só mundo, elenco, ações (nas palavras) e planos (nas curvas).
+3. Cena: copiar `06-FERRAMENTAS/motor-3d/exemplos/marrecos/cena.js` (vídeo inteiro, 8 blocos; o `teste/cena.js` é o curto) e trocar só mundo, elenco, ações (nas palavras) e planos (nas curvas). Bicho em quantidade = `Bando`; nuvem de bichos = `Enxame`; virada sombria = `look` animado (`ceu`, `sol`, `amb`).
 4. Conferir quadros: `node render.js <pasta> <pasta>/q --quadros 1,3.5,6…` (um por plano) → olhar a folha contra a checklist §5.
 5. Render: `node render.js <pasta> <pasta>/final.mp4 2` (≈ 30 min para 10 s na nuvem, sem placa de vídeo; no PC com placa é bem mais rápido).
 6. Medir: `06-FERRAMENTAS/analise-quadros/medir.py` no MP4 e comparar com `medicoes/` (movimentos/min, saturação, vinheta, desfoque).
