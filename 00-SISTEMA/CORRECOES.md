@@ -35,3 +35,4 @@ v1 · 20/11/2026 · orquestrador. Toda correção do dono entra aqui. Repetiu 2 
 | 28/11/2026 | stickman | Pote no CTA descentralizado e pequeno | Produto centralizado e grande no CTA; boneco ao lado sem cobrir | → promovida (skill stickman, CTA) |
 | 28/11/2026 | roteiro | Final só emocional | Fechar com razão: preço BF quase metade, "tá acabando", "vale testar pelo preço", "nesse link", "se sair do vídeo talvez não ache" (⚠️ envelhece: trocar após a BF) | → promovida (skill stickman, CTA) |
 | 01/12/2026 | roteiro | Dor ambígua ("estufada"), pouco humano | Uma ideia por frase, um sentido só, fala de amiga; gancho passa/fica; ritmo de música | → promovida (FORMATO §0a, skill stickman) |
+| 06/12/2026 | stickman (biblioteca 3D) | análise feita em 1 quadro por segundo; legenda estimada em 55–60% da altura | **Análise de referência é quadro a quadro (30 fps)**: medir todos os quadros com código + olhar a 30 fps os trechos-chave. Legenda medida = 70% |

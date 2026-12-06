@@ -1,5 +1,6 @@
 # CÂMERA E MOVIMENTO
 v1 · 06/12/2026 · orquestrador · fonte: REF-S10–S13 (folhas 1 fps, tiras 6 fps, detector de corte do ffmpeg)
+> ⚠️ Os números medidos quadro a quadro estão em **`MOVIMENTO.md`** e mandam sobre este arquivo onde houver diferença (ex.: plano médio de 1,5 s aqui → na medição a câmera muda a cada 1,7 s, quase sempre sem corte; dissolve 4–8 quadros).
 
 ## 1. Ritmo
 | Medida | Valor |

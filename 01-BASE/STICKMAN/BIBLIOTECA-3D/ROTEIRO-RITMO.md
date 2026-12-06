@@ -1,5 +1,5 @@
 # ROTEIRO E RITMO · a história, a voz e a legenda
-v1 · 06/12/2026 · orquestrador · fonte: transcrições em `referencias/transcricoes.txt` (tempo por palavra nos `-palavras.json`)
+v2 · 06/12/2026 · orquestrador (legenda medida quadro a quadro) · fonte: transcrições em `referencias/transcricoes.txt` (tempo por palavra nos `-palavras.json`)
 
 ## 1. A estrutura (igual nos 4)
 | Bloco | Tempo | Função psicológica | S10 árvore | S11 foguetes | S12 trilhos | S13 jarro |
@@ -37,8 +37,8 @@ v1 · 06/12/2026 · orquestrador · fonte: transcrições em `referencias/transc
 | Unidade | **1 palavra por vez** (às vezes 2–3 curtas juntas: "into the stump.", "the whole") |
 | Fonte | sem serifa, **negrito pesado** (tipo Montserrat ExtraBold/Arial Black) |
 | Cor | branco com **contorno preto** fino + leve sombra |
-| Posição | centro horizontal, ~55–60 % da altura (sobre o peito do personagem) |
-| Tamanho | ~6–7 % da largura por letra (menor que título; lê sem cobrir o rosto) |
+| Posição | centro horizontal, **70,3 % da altura** (y ≈ 1350 px em 1920) · medido em todos os quadros (v2; a v1 dizia 55–60 %, estimativa errada) |
+| Tamanho | texto com ~2,8 % da altura da tela (fonte ≈ 72–76 px em 1920) · largura mediana 27 % da tela |
 | Pontuação | mantém vírgula, ponto e "?" |
 | Sincronia | troca no início de cada palavra (tempo real da voz) |
 
