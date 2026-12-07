@@ -1,5 +1,5 @@
 # Os 200 marrecos do Seu Tonho · vídeo exemplo (estilo 2D-em-3D)
-v1 · 06/12/2026 · orquestrador · 59,7 s · 35 planos (1 corte a cada 1,7 s) · voz: narradora Thalita + Juca (Antonio)
+v2 · 07/12/2026 · orquestrador (v1 06/12; v2 = re-render com o capricho de textura: sombra arejada, árvore com folha, água viva, chão sem listras) · 59,7 s · 35 planos (1 corte a cada 1,7 s) · voz: narradora Thalita + Juca (Antonio)
 
 História absurda e verdadeira na essência: o arroz com marreco existe (o pato come o mato e os bichos, aduba e mexe a água).
 
@@ -16,4 +16,4 @@ História absurda e verdadeira na essência: o arroz com marreco existe (o pato 
 
 Peças novas que este vídeo criou (já na biblioteca): `motor/bando.js` (Bando + Enxame), `motor/kits/arroz.js`, efeitos inseto · névoa · cocô · anel, ações `nega` e `treme`, props `veneno` e `saco`, look animado (`ceu`, `sol`, `amb`).
 
-Refazer: `python3 ../../voz_elenco.py falas.tsv . elenco.json` (voz) · `node ../../render.js . marrecos.mp4 3` (vídeo, ~1 h na nuvem).
+Refazer: `python3 ../../voz_elenco.py falas.tsv . elenco.json` (voz) · `node ../../render.js . marrecos.mp4 4` (vídeo, ~20 min na nuvem com 4 navegadores).

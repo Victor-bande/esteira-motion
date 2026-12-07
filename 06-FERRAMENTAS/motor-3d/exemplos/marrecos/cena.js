@@ -155,7 +155,7 @@ export default async function (M) {
     new M.Efeito(M, 'anel', { caminho: () => [x, 0.075, z], vida: [t0, t0 + 0.6], tam: 0.55, deitado: true }); }
   for (const [x, y, z, d] of [[2.2, 1.9, 10.7, 0], [3.7, 1.7, 10.6, 0.08], [2.9, 2.2, 10.5, 0.15]]) new M.Efeito(M, 'brilho', { caminho: () => [x, y, z], vida: [M.reacao('caro') + d, M.reacao('caro') + d + 0.27], tam: 0.5 });
   // ---------- look: o céu escurece na virada e volta no clímax ----------
-  const ESC = { ceu: 0.36, sol: 0.2, amb: 0.5, sat: 0.84, balanco: '#d2daea', tinta: '#a9b2c4', vinheta: 0.26, contraste: 1.08 };
+  const ESC = { ceu: 0.5, sol: 0.22, amb: 0.7, sat: 0.86, balanco: '#c9d6f0', tinta: '#b0bad0', vinheta: 0.24, contraste: 1.06, preto: 0.09 };   // tempestade azulada e arejada (como a noite do S13), nunca preto chapado
   const vai = (t0, t1, volta = false) => Object.fromEntries(Object.entries(ESC).map(([k, v]) => [k, volta ? [t0, t1, v, M.look[k]] : [t0, t1, M.look[k], v]]));
   const tPato = M.p('pato');
   // ---------- planos (35 em 59,7 s ≈ 1 corte a cada 1,7 s, como medido) ----------

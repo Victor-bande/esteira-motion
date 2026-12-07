@@ -5,7 +5,9 @@ description: STICKMAN · vídeo explicativo com bonequinho para TikTok Shop ("ex
 
 # stickman · vídeo explicativo com bonequinho
 
-v1 · 27/11/2026 · orquestrador. Formato e psicologia: `01-BASE/STICKMAN/FORMATO.md` (ler a seção que a etapa usa, não o arquivo inteiro). Estruturas: `04-ESTRUTURAS/E06–E09` (DNA frase a frase).
+v1 · 27/11/2026 · orquestrador (nota 07/12). **Desde 06/12 o visual é sempre 2D-em-3D (regra do dono):** esta skill cuida do roteiro explicativo com produto (E06–E09, CTA, fotos reais); o vídeo sai pela skill `stickman-3d` (motor `06-FERRAMENTAS/motor-3d/`). O motor 2D antigo (`motion-template/stickman.html`) só se o dono pedir.
+
+Formato e psicologia: `01-BASE/STICKMAN/FORMATO.md` (ler a seção que a etapa usa, não o arquivo inteiro). Estruturas: `04-ESTRUTURAS/E06–E09` (DNA frase a frase).
 
 ## Entrada (o mínimo)
 Produto na biblioteca (`03-PRODUTOS/P-…/CARTAO.md` + `fotos/`) · uma estrutura (E06–E09 ou nova) · o tema (dor + porquê escondido). Faltou produto → `dossie-produto` antes. Faltou tema → propor 3 do MVM/dossiê em 1 linha cada.

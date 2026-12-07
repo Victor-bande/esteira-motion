@@ -1,7 +1,13 @@
 # BIBLIOTECA · STICKMAN 3D ("bonequinho chapado em mundo 3D")
-v3 · 06/12/2026 (cérebro + biblioteca visual + motor 2D-em-3D) · orquestrador · fonte: 4 vídeos de referência que o dono mandou em 06/12 (REF-S10 a S13)
+v4 · 07/12/2026 (+ VISUAL/: pranchas JPG para a IA · regra de capricho de textura) · v3 06/12 (cérebro + biblioteca visual + motor 2D-em-3D) · orquestrador · fonte: 4 vídeos de referência que o dono mandou em 06/12 (REF-S10 a S13)
 
 > Estilo de **referência**, não de cópia. Os personagens, nomes e cenários destes vídeos são de outro canal: aqui guardamos a **gramática** (como se constrói), e os nossos personagens são criados do zero (ver `PERSONAGENS.md` › "Como fazer o nosso").
+
+## Onde está cada coisa
+- `CEREBRO.md`: ler antes de criar (1 página).
+- `VISUAL/INDICE.md`: pranchas JPG com código, para a IA olhar a peça certa. A IA abre só a prancha que a etapa pede.
+- `BIBLIOTECA-VISUAL.html`: a mesma biblioteca para o dono abrir no celular.
+- Skill de criação de vídeo: `.claude/skills/stickman-3d/`.
 
 ## O estilo em 1 frase
 Bonequinho **2D chapado** (cabeça redonda branca, contorno preto grosso, corpo em forma de gota com a roupa, braços e pernas de palito) **dentro de um cenário 3D rico e iluminado**, com câmera que nunca para, uma imagem nova a cada 1–2 s, narração rápida em 3ª pessoa contando uma história real e estranha, e legenda de **1 palavra por vez** no meio da tela.

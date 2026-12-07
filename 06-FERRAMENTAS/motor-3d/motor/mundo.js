@@ -1,4 +1,4 @@
-// mundo.js · v1 · 06/12/2026 · o cenário 3D: céu, sol, chão com textura real, grama viva, modelos CC0 espalhados, colinas e névoa.
+// mundo.js · v2 · 07/12/2026 · o cenário 3D: céu, sol, chão com textura real, grama viva, modelos CC0 espalhados, colinas e névoa.
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { RGBELoader } from 'three/addons/loaders/RGBELoader.js';
@@ -8,7 +8,7 @@ export const rng = s => () => { s |= 0; s = s + 0x6D2B79F5 | 0; let t = Math.imu
 const h2 = (x, z) => { const s = Math.sin(x * 127.1 + z * 311.7) * 43758.5453; return s - Math.floor(s); };
 export function ruido2(x, z) { const ix = Math.floor(x), iz = Math.floor(z), fx = x - ix, fz = z - iz, u = fx * fx * (3 - 2 * fx), v = fz * fz * (3 - 2 * fz);
   return (h2(ix, iz) * (1 - u) + h2(ix + 1, iz) * u) * (1 - v) + (h2(ix, iz + 1) * (1 - u) + h2(ix + 1, iz + 1) * u) * v; }
-const GLSL_RUIDO = `float h2(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+export const GLSL_RUIDO = `float h2(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
 float ruido2(vec2 p){ vec2 i = floor(p), f = fract(p), u = f*f*(3.0-2.0*f); return mix(mix(h2(i), h2(i+vec2(1,0)), u.x), mix(h2(i+vec2(0,1)), h2(i+vec2(1,1)), u.x), u.y); }`;
 const A = 'assets/';
 const texCache = {};
@@ -59,16 +59,21 @@ export async function ceu(M, nome, { giro = 0, solAz = null, ganho = 1, luzAmb =
 }
 // ---------- chão: textura real com variação grande (quebra a repetição) ----------
 export function alturaRelevo(x, z, plano = 70, alt = 32) { const r = Math.hypot(x, z), k = Math.min(1, Math.max(0, (r - plano) / (plano * 2.5))), kk = k * k * (3 - 2 * k);
-  return kk * (ruido2(x * 0.0045, z * 0.0045) * alt + ruido2(x * 0.017 + 3, z * 0.017) * alt * 0.22) - 0.02 * kk; }
+  return kk * (ruido2(x * 0.0045, z * 0.0045) * alt + ruido2(x * 0.017 + 3, z * 0.017) * alt * 0.1) - 0.02 * kk; }
 export function chao(M, nome, { tam = 1400, rep = 3.5, cor = '#ffffff', macro = 0.35, cor2 = null, y = 0, relevo = false } = {}) {
   const mat = materialPBR(M, nome, { rep: tam / rep, cor });
   const c2 = new THREE.Color(cor2 || cor);
   mat.onBeforeCompile = s => { s.uniforms.cor2 = { value: c2 };
     s.vertexShader = 'varying vec3 vMundo;\n' + s.vertexShader.replace('#include <worldpos_vertex>', '#include <worldpos_vertex>\n vMundo = (modelMatrix * vec4(transformed, 1.0)).xyz;');
-    s.fragmentShader = 'varying vec3 vMundo; uniform vec3 cor2;\n' + GLSL_RUIDO + '\n' + s.fragmentShader.replace('#include <map_fragment>', `#include <map_fragment>
+    // sem repetição: 2 leituras da textura (escala e giro diferentes) misturadas por ruído; de longe vira a cor média e perde o relevo (nada de listras de gramado)
+    s.fragmentShader = 'varying vec3 vMundo; uniform vec3 cor2; float fadeLonge;\n' + GLSL_RUIDO + '\n' + s.fragmentShader.replace('#include <map_fragment>', `
+      vec2 uvB = mat2(0.8, -0.6, 0.6, 0.8) * vMapUv * 0.61 + vec2(0.37, 0.71);
+      vec4 tx = mix(texture2D(map, vMapUv), texture2D(map, uvB), smoothstep(0.3, 0.7, ruido2(vMundo.xz * 0.07 + 3.1)));
+      fadeLonge = smoothstep(18.0, 80.0, length(vMundo - cameraPosition));
+      tx.rgb = mix(tx.rgb, texture2D(map, vMapUv, 7.0).rgb, fadeLonge * 0.8); diffuseColor *= tx;
       float n1 = ruido2(vMundo.xz * 0.035), n2 = ruido2(vMundo.xz * 0.11 + 7.0); diffuseColor.rgb *= mix(vec3(1.0), cor2 / max(diffuse, vec3(0.001)), smoothstep(0.35, 0.75, n1));
-      diffuseColor.rgb *= 1.0 + ${macro.toFixed(3)} * (n2 - 0.5);`); };
-  const seg = relevo ? 240 : 1, g = new THREE.PlaneGeometry(tam, tam, seg, seg); g.rotateX(-Math.PI / 2);
+      diffuseColor.rgb *= 1.0 + ${macro.toFixed(3)} * (n2 - 0.5); diffuseColor.rgb *= mix(vec3(0.9, 0.98, 0.84), vec3(1.08, 1.05, 0.9), ruido2(vMundo.xz * 0.009 + 1.7));`).replace('#include <normal_fragment_maps>', THREE.ShaderChunk.normal_fragment_maps.replace('mapN.xy *= normalScale;', 'mapN.xy *= normalScale * (1.0 - fadeLonge);')); };
+  const seg = relevo ? 400 : 1, g = new THREE.PlaneGeometry(tam, tam, seg, seg); g.rotateX(-Math.PI / 2);
   if (relevo) { const p = g.attributes.position; for (let i = 0; i < p.count; i++) p.setY(i, alturaRelevo(p.getX(i), p.getZ(i), relevo.plano, relevo.alt)); g.computeVertexNormals(); M.relevo = relevo; }
   const m = new THREE.Mesh(g, mat); m.position.y = y; m.receiveShadow = true; M.cena.add(m); return m;
 }
@@ -122,19 +127,49 @@ export async function espalha(M, nome, { area, n, escala = [0.8, 1.2], excluir =
     out.push(await poe(M, nome, [x, 0, z], { escala: escala[0] + r() * (escala[1] - escala[0]), giro: r() * 360, sombra })); }
   return out;
 }
-// ---------- árvores de longe (leves; a névoa e o desfoque fazem o resto) ----------
-export function arvoresLonge(M, { n = 90, raio = [70, 420], semente = 21, cores = ['#2f5a22', '#3d6b28', '#4b7a2e'] } = {}) {
+// ---------- árvores (copa de folhas, não de massinha): miolo escuro + cartões de folhas com luz de copa ----------
+let TF = null;
+function texFolhas() {   // cacho de folhas desenhado (tons de cinza; a cor vem de cada árvore)
+  if (TF) return TF; const N = 256, cv = document.createElement('canvas'); cv.width = cv.height = N; const c = cv.getContext('2d'), r = rng(31);
+  for (let i = 0; i < 150; i++) { const a = r() * 6.283, d = Math.sqrt(r()) * 92, x = N / 2 + Math.cos(a) * d, y = N / 2 + Math.sin(a) * d, L = 22 + r() * 18, w = 9 + r() * 6, g = Math.round(150 + r() * 105);
+    c.save(); c.translate(x, y); c.rotate(r() * 6.283); c.beginPath(); c.moveTo(-L / 2, 0); c.quadraticCurveTo(0, -w, L / 2, 0); c.quadraticCurveTo(0, w, -L / 2, 0);
+    c.fillStyle = `rgb(${g},${g},${g})`; c.fill(); c.strokeStyle = 'rgba(0,0,0,0.28)'; c.lineWidth = 1.5; c.stroke(); c.restore(); }
+  TF = new THREE.CanvasTexture(cv); TF.colorSpace = THREE.SRGBColorSpace; TF.anisotropy = 8; return TF;
+}
+const BLOBS = [[0, 2.4, 0, 1.25], [0.8, 2.9, 0.5, 1.1], [-0.7, 2.7, 0.4, 1.15], [0.5, 3.4, -0.6, 1.0]];   // x, y, z, raio da copa (tamanho 1)
+export function arvoresLonge(M, { n = 90, raio = [70, 420], semente = 21, cores = ['#2f5a22', '#3d6b28', '#4b7a2e'], folhas = 64, pos = null } = {}) {
   const r = rng(semente), copa = [], C = cores.map(c => new THREE.Color(c));
-  for (let i = 0; i < 4; i++) { const g = new THREE.IcosahedronGeometry(1, 2), p = g.attributes.position;
-    for (let j = 0; j < p.count; j++) { const k = 1 + (ruido2(p.getX(j) * 3 + i, p.getZ(j) * 3) - 0.5) * 0.35; p.setXYZ(j, p.getX(j) * k, p.getY(j) * k * 0.85, p.getZ(j) * k); }
-    g.scale(1.25, 1, 1.25); g.computeVertexNormals(); g.translate([0, 0.8, -0.7, 0.5][i], [2.4, 2.9, 2.7, 3.4][i], [0, 0.5, 0.4, -0.6][i]); copa.push(g); }
-  const gc = mergeGeometries(copa), gt = new THREE.CylinderGeometry(0.15, 0.25, 2.2, 6).translate(0, 1.1, 0);
-  const mc = new THREE.MeshStandardMaterial({ roughness: 0.9 }), mt = new THREE.MeshStandardMaterial({ color: '#5a4030', roughness: 0.9 });
+  for (const [bx, by, bz, br] of BLOBS) { const g = new THREE.IcosahedronGeometry(1, 3), p = g.attributes.position;
+    for (let j = 0; j < p.count; j++) { const x = p.getX(j), y = p.getY(j), z = p.getZ(j), k = 1 + (ruido2(x * 3 + bx * 5, z * 3 + y * 2) - 0.5) * 0.4 + (ruido2(x * 7 + 9, y * 7 + z * 3) - 0.5) * 0.18;
+      p.setXYZ(j, x * k * br * 0.88, y * k * br * 0.8, z * k * br * 0.88); }
+    g.computeVertexNormals(); g.translate(bx, by, bz); copa.push(g); }
+  const gc = mergeGeometries(copa), gt = new THREE.CylinderGeometry(0.12, 0.26, 2.4, 7).translate(0, 1.2, 0);
+  const mc = new THREE.MeshStandardMaterial({ roughness: 0.95 }), mt = new THREE.MeshStandardMaterial({ color: '#4a3526', roughness: 0.95 });
+  mc.onBeforeCompile = s => { s.fragmentShader = s.fragmentShader.replace('#include <color_fragment>', '#include <color_fragment>\n diffuseColor.rgb *= 0.55;'); };   // miolo na sombra das folhas
+  const lugares = [];
+  for (let i = 0; i < n; i++) { let x, z; if (pos) [x, z] = pos[i]; else { const a = r() * Math.PI * 2, d = raio[0] + r() * (raio[1] - raio[0]); x = Math.cos(a) * d; z = Math.sin(a) * d; }
+    lugares.push([x, M.relevo ? alturaRelevo(x, z, M.relevo.plano, M.relevo.alt) - 0.3 : 0, z, 1.6 + r() * 2.2, r() * 6, 0.8 + r() * 0.5]); }
+  n = lugares.length;
   const ic = new THREE.InstancedMesh(gc, mc, n), it = new THREE.InstancedMesh(gt, mt, n), o = new THREE.Object3D();
-  for (let i = 0; i < n; i++) { const a = r() * Math.PI * 2, d = raio[0] + r() * (raio[1] - raio[0]), x = Math.cos(a) * d, z = Math.sin(a) * d, s = 1.6 + r() * 2.2;
-    o.position.set(x, M.relevo ? alturaRelevo(x, z, M.relevo.plano, M.relevo.alt) - 0.3 : 0, z); o.rotation.y = r() * 6; o.scale.set(s, s * (0.8 + r() * 0.5), s); o.updateMatrix();
-    ic.setMatrixAt(i, o.matrix); it.setMatrixAt(i, o.matrix); ic.setColorAt(i, C[i % C.length]); }
-  M.cena.add(ic, it); return ic;
+  // cartões de folha: na casca de cada bolha, normal = da copa (a copa acende como uma nuvem, borda recortada de folha)
+  const gf = new THREE.PlaneGeometry(1, 1), nf = n * folhas, mf = new THREE.MeshStandardMaterial({ map: texFolhas(), alphaTest: 0.45, alphaToCoverage: true, side: THREE.DoubleSide, roughness: 0.85 });
+  const fol = new THREE.InstancedMesh(gf, mf, nf), aN = new Float32Array(nf * 3), q = new THREE.Object3D(), v = new THREE.Vector3(), cc = new THREE.Color();
+  let k = 0;
+  lugares.forEach(([x, y, z, s, gir, ey], i) => { o.position.set(x, y, z); o.rotation.set(0, gir, 0); o.scale.set(s, s * ey, s); o.updateMatrix();
+    ic.setMatrixAt(i, o.matrix); it.setMatrixAt(i, o.matrix); const ci = C[i % C.length]; ic.setColorAt(i, ci);
+    const centro = new THREE.Vector3(0.15, 2.9, 0.05).applyMatrix4(o.matrix);
+    for (let f = 0; f < folhas; f++) { const [bx, by, bz, br] = BLOBS[f % BLOBS.length]; v.set(r() * 2 - 1, r() * 2 - 1.1, r() * 2 - 1).normalize();
+      q.position.set(bx + v.x * br * (0.78 + r() * 0.2), by + v.y * br * 0.72 * (0.78 + r() * 0.2), bz + v.z * br * (0.78 + r() * 0.2)).applyMatrix4(o.matrix);
+      q.rotation.set(r() * 6.28, r() * 6.28, r() * 6.28); q.scale.setScalar(s * (0.75 + r() * 0.45)); q.updateMatrix(); fol.setMatrixAt(k, q.matrix);
+      const nn = q.position.clone().sub(centro).normalize(); aN.set([nn.x, nn.y, nn.z], k * 3);
+      fol.setColorAt(k, cc.copy(ci).multiplyScalar(0.85 + r() * 0.35)); k++; } });
+  gf.setAttribute('aNrm', new THREE.InstancedBufferAttribute(aN, 3));
+  mf.onBeforeCompile = s => { s.uniforms.uTempo = M.u.tempo;
+    s.vertexShader = 'attribute vec3 aNrm; uniform float uTempo;\n' + s.vertexShader.replace('#include <defaultnormal_vertex>', '#include <defaultnormal_vertex>\n transformedNormal = normalize(normalMatrix * aNrm);')
+      .replace('#include <begin_vertex>', '#include <begin_vertex>\n transformed.xy += sin(uTempo * 1.7 + instanceMatrix[3].x * 0.3 + instanceMatrix[3].z * 0.2) * 0.04;');
+    s.fragmentShader = s.fragmentShader.replace('#include <normal_fragment_begin>', THREE.ShaderChunk.normal_fragment_begin.replace('gl_FrontFacing ? 1.0 : - 1.0', '1.0')); };
+  fol.castShadow = true; fol.receiveShadow = true; ic.castShadow = it.castShadow = true;
+  M.cena.add(ic, it, fol); return ic;
 }
 // ---------- colinas ao longe ----------
 export function colinas(M, { n = 14, raio = [140, 420], alt = [12, 45], semente = 5, cor = '#6f8f3a', nome = 'aerial_grass_rock' } = {}) {

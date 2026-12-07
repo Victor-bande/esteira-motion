@@ -1,4 +1,4 @@
-// nucleo.js · v1 · 06/12/2026 · o motor: render 3D + profundidade de campo + cor/tom/vinheta medidos nos virais + câmera nas curvas do dono.
+// nucleo.js · v2 · 07/12/2026 · o motor: render 3D + profundidade de campo + cor/tom/vinheta medidos nos virais + câmera nas curvas do dono.
 // API da página: await window.iniciar() → { duracao } · await window.render(t) · window.legenda(t)
 import * as THREE from 'three';
 import { carregaCurvas, curva, anima } from './curvas.js';
@@ -29,7 +29,7 @@ const PROF = `uniform float perto, longe, foco, abertura; float linz(float d){ r
   float coc(float z){ return min(abertura * abs(1.0 - foco / z), abertura * 1.5); }`;
 const U = { tCor: { value: rtCena.texture }, tProf: { value: rtCena.depthTexture }, tMeia: { value: rtMeia.texture }, perto: { value: cam.near }, longe: { value: cam.far },
   foco: { value: 10 }, abertura: { value: 14 }, px: { value: new THREE.Vector2(2 / W, 2 / H) }, expo: M.u.expo, sat: { value: 1.12 }, contraste: { value: 1.04 },
-  vinheta: { value: 0.14 }, grao: { value: 0.006 }, quadro: { value: 0 }, balanco: { value: new THREE.Color(1, 1, 1) }, branco: { value: 0 }, tA: { value: rtA.texture }, tB: { value: rtB.texture }, mist: { value: 0 } };
+  vinheta: { value: 0.14 }, preto: { value: 0.06 }, grao: { value: 0.006 }, quadro: { value: 0 }, balanco: { value: new THREE.Color(1, 1, 1) }, branco: { value: 0 }, tA: { value: rtA.texture }, tB: { value: rtB.texture }, mist: { value: 0 } };
 // profundidade de campo (meia resolução, "dispersão por coleta": o fundo não vaza no personagem em foco)
 const matDOF = new THREE.ShaderMaterial({ uniforms: U, vertexShader: VQ, fragmentShader: PROF + `
   uniform sampler2D tCor, tProf; uniform vec2 px; varying vec2 vUv;
@@ -40,14 +40,14 @@ const matDOF = new THREE.ShaderMaterial({ uniforms: U, vertexShader: VQ, fragmen
     gl_FragColor = vec4(cor / tot, 1.0); }` });
 // cor final: ACES (curva de tom) + saturação + contraste + vinheta + grão quase zero (medidos nos virais)
 const matCor = new THREE.ShaderMaterial({ uniforms: U, vertexShader: VQ, fragmentShader: PROF + `
-  uniform sampler2D tCor, tProf, tMeia; uniform float expo, sat, contraste, vinheta, grao, quadro, branco; uniform vec3 balanco; varying vec2 vUv;
+  uniform sampler2D tCor, tProf, tMeia; uniform float expo, sat, contraste, vinheta, preto, grao, quadro, branco; uniform vec3 balanco; varying vec2 vUv;
   vec3 aces(vec3 x){ return clamp((x * (2.51 * x + 0.03)) / (x * (2.43 * x + 0.59) + 0.14), 0.0, 1.0); }
   vec3 srgb(vec3 c){ return mix(c * 12.92, 1.055 * pow(c, vec3(1.0 / 2.4)) - 0.055, step(0.0031308, c)); }
   float h(vec2 p){ return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }
   void main(){ float cc = coc(linz(texture2D(tProf, vUv).r)); vec3 c = mix(texture2D(tCor, vUv).rgb, texture2D(tMeia, vUv).rgb, smoothstep(0.8, 3.0, cc));
     c = aces(c * expo * balanco); float l = dot(c, vec3(0.2126, 0.7152, 0.0722)); c = max(mix(vec3(l), c, sat), 0.0);
     vec3 s = (srgb(c) - 0.5) * contraste + 0.5; vec2 q = (vUv - 0.5) * vec2(1.0, 1.0); float d = length(q) * 2.0;
-    s *= 1.0 - vinheta * smoothstep(0.35, 1.45, d); s += (h(gl_FragCoord.xy + quadro * 7.13) - 0.5) * grao; s = mix(s, vec3(1.0), branco);
+    s *= 1.0 - vinheta * smoothstep(0.35, 1.45, d); s += preto * (1.0 - s) * (1.0 - s); s += (h(gl_FragCoord.xy + quadro * 7.13) - 0.5) * grao; s = mix(s, vec3(1.0), branco);
     gl_FragColor = vec4(clamp(s, 0.0, 1.0), 1.0); }` });
 const matMist = new THREE.ShaderMaterial({ uniforms: U, vertexShader: VQ, fragmentShader: `uniform sampler2D tA, tB; uniform float mist; varying vec2 vUv;
   void main(){ gl_FragColor = vec4(mix(texture2D(tA, vUv).rgb, texture2D(tB, vUv).rgb, mist), 1.0); }` });
@@ -81,7 +81,7 @@ function vista(pl, t, destino) {
   const L = (k) => { const v = lk[k] ?? M.look[k]; if (!Array.isArray(v)) return v; const u = curva('easy_ease')(Math.min(1, Math.max(0, (t - v[0]) / (v[1] - v[0]))));
     return typeof v[2] === 'number' ? v[2] + (v[3] - v[2]) * u : '#' + cor.set(v[2]).lerp(cor2.set(v[3]), u).getHexString(); };
   U.foco.value = typeof fo === 'number' ? fo : typeof fo === 'string' && M.bonecos[fo] ? cam.position.distanceTo(M.bonecos[fo].c.mesh.position.clone().add(new THREE.Vector3(0, 1.1, 0))) : c.pos.distanceTo(c.alvo);
-  U.abertura.value = pl.abertura ?? 14; U.sat.value = L('sat'); U.contraste.value = L('contraste'); U.vinheta.value = L('vinheta');
+  U.abertura.value = pl.abertura ?? 14; U.sat.value = L('sat'); U.contraste.value = L('contraste'); U.vinheta.value = L('vinheta'); U.preto.value = L('preto');
   M.u.expo.value = L('expo'); U.balanco.value.set(L('balanco')); M.u.tinta.value.set(L('tinta')); M.u.ceu.value = L('ceu'); if (M.cena.fog && M.corHorizonte) M.cena.fog.color.copy(M.corHorizonte).multiplyScalar(L('ceu'));
   if (M.sol) M.sol.intensity = M.solBase * L('sol'); M.cena.environmentIntensity = M.ambBase * L('amb');
   for (const b of M.bandos) b.atualiza(t, cam);
@@ -108,7 +108,7 @@ let R = null;
 window.iniciar = async () => {
   await carregaCurvas('../../01-BASE/STICKMAN/BIBLIOTECA-3D/curvas.json');
   const tempos = await (await fetch(Q.get('tempos'))).json(); montaLegenda(tempos); M.tempos = tempos;
-  M.look = { expo: 1.0, sat: 1.0, contraste: 1.04, vinheta: 0.14, balanco: '#ffffff', tinta: '#ffffff', ceu: 1, sol: 1, amb: 1 };   // calibrado: medição do teste × virais (06/12)
+  M.look = { expo: 1.0, sat: 1.0, contraste: 1.04, vinheta: 0.14, preto: 0.06, balanco: '#ffffff', tinta: '#ffffff', ceu: 1, sol: 1, amb: 1 };   // calibrado: medição do teste × virais (06/12) · preto = sombra arejada (5º percentil 0,14 nos virais, 07/12)
   const mod = await import('./../' + Q.get('cena')); R = await mod.default(M);
   R.planos.sort((a, b) => a.ini - b.ini); for (let i = 0; i < R.planos.length; i++) R.planos[i].fim = R.planos[i + 1] ? R.planos[i + 1].ini : R.duracao;
   for (const [quem, b] of Object.entries(R.falas || {})) for (const f of tempos.filter(x => x.quem === quem)) M.bonecos[b].fala(f.inicio, f.fim, f.palavras);

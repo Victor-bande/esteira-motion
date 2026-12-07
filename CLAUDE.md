@@ -1,11 +1,12 @@
 # ESTEIRA MOTION · orquestrador
 
-v1 · 20/11/2026 · Claude (orquestrador). Este arquivo é lido em toda sessão aberta neste repositório. **Quem lê este arquivo é o orquestrador:** recebe o pedido do dono, decide a etapa, chama a skill certa com os arquivos certos, guarda tudo na biblioteca e diz o próximo passo.
+v2 · 07/12/2026 · Claude (orquestrador) · v1 20/11 (formato 2D-em-3D amarrado em 07/12). Este arquivo é lido em toda sessão aberta neste repositório. **Quem lê este arquivo é o orquestrador:** recebe o pedido do dono, decide a etapa, chama a skill certa com os arquivos certos, guarda tudo na biblioteca e diz o próximo passo.
 
 ## O que a operação faz
 Vídeo de venda para TikTok Shop em **motion** (gráfico em código, com voz de IA). A copy **modela a estrutura de um viral que já vendeu**; o visual sai em motion, não em avatar/Flow.
 Conta ativa: **C01 · Malu · BR** (@dicasdamalu8) · nicho saúde e bem-estar.
-**Formato principal desde 27/11: STICKMAN** (explicativo com bonequinho; ensina o porquê e o produto entra no fim como o meio). Formato: `01-BASE/STICKMAN/FORMATO.md` · skill `stickman` · estruturas E06–E09. Tudo grátis: Claude + voz neural + motor em código (Nano Banana/Flow só se o dono pedir).
+**Formato visual fixo desde 06/12 (regra do dono): 2D-EM-3D** = bonequinho 2D chapado dentro de cenário 3D com textura real, câmera nas curvas medidas quadro a quadro, no capricho dos virais. Qualquer ideia (futebol, horta, saúde, cozinha…) sai neste estilo. Skill `stickman-3d` (criação de vídeo, da ideia ao Drive) · cérebro `01-BASE/STICKMAN/BIBLIOTECA-3D/CEREBRO.md` · biblioteca visual para a IA `01-BASE/STICKMAN/BIBLIOTECA-3D/VISUAL/INDICE.md` · motor `06-FERRAMENTAS/motor-3d/` · modelo de vídeo inteiro `06-FERRAMENTAS/motor-3d/exemplos/marrecos/`.
+**Copy principal desde 27/11: STICKMAN** (explicativo com bonequinho; ensina o porquê e o produto entra no fim como o meio). Formato: `01-BASE/STICKMAN/FORMATO.md` · skill `stickman` · estruturas E06–E09. Tudo grátis: Claude + voz neural + motor em código (Nano Banana/Flow só se o dono pedir).
 
 ## Leis da venda (do dono · valem em toda copy, toda skill)
 1. **A copy é o trabalho.** O motion só visualiza: dinâmico, prende o olho, segue os princípios de vídeo que vende. Template fixo (`02-CONTAS/{CONTA}/KIT-VISUAL.md`); cada vídeo troca só o conteúdo. Não gastar esforço reinventando visual.
@@ -34,7 +35,8 @@ Conta ativa: **C01 · Malu · BR** (@dicasdamalu8) · nicho saúde e bem-estar.
 | **Produto** (Zico) | `dossie-produto` | guarda tudo do produto: dossiê, ângulos, fotos, oferta atemporal | `03-PRODUTOS/` |
 | **Roteiro** (Ronaldinho) | `cardapio-matriz` | encaixa o produto na estrutura: ângulos × ganchos, copy literal | `05-VIDEOS/{MATRIZ}/` |
 | **Motion** | `claude-video` | roteiro aprovado → MP4 pronto para postar | `05-VIDEOS/{MATRIZ}/{ÂNGULO}/` |
-| **Stickman** | `stickman` | tema + produto + estrutura E06–E09 → roteiro, voz, cenas do bonequinho, MP4 no Drive | `05-VIDEOS/{MATRIZ}/{ÂNGULO}/` |
+| **Stickman** | `stickman` | tema + produto + estrutura E06–E09 → roteiro explicativo (o visual sai pela `stickman-3d`) | `05-VIDEOS/{MATRIZ}/{ÂNGULO}/` |
+| **Vídeo 2D-em-3D** | `stickman-3d` | ideia ou roteiro → 8 blocos, vozes do elenco, cena no motor 3D, quadros de conferência, MP4 no Drive, commit | `05-VIDEOS/{MATRIZ}/{ÂNGULO}/motion3d/` |
 | **Métricas** (Sócrates) | `leitura-metricas` | lê os números que o dono manda, veredito pela régua do Nick | `02-CONTAS/{CONTA}/REGISTRO.md` |
 | **Próxima variação** | `proxima-variacao` | com a leitura, decide QUAL a próxima variação e ONDE (célula, matriz) e ordena a fila | `MATRIZ.md` · `PAINEL.md` |
 
@@ -45,7 +47,8 @@ Conta ativa: **C01 · Malu · BR** (@dicasdamalu8) · nicho saúde e bem-estar.
 | Manda material de produto (prints, rótulo, fotos, briefing, copys) | `03-PRODUTOS/INDICE.md` | `dossie-produto` → ✋ G0 |
 | "Faz um vídeo de X na estrutura Y" / "abre matriz" | estrutura **e** produto na biblioteca; faltou → chamar a skill da biblioteca ANTES | abrir `MATRIZ.md` ✋ G1 → `cardapio-matriz` → ✋ G2 |
 | Copy aprovada → produzir | `ROTEIRO.md` aprovado, fotos do produto, `KIT-VISUAL.md` e `VOZ.md` da conta | `claude-video` (ver "Ponte para o motion") ✋ G3 → ✋ G4 |
-| "Faz um stickman de X" / tema ou produto para o bonequinho | produto na biblioteca (CARTAO + fotos) e estrutura E06–E09 | `stickman` (G2 roteiro e G4 vídeo podem ser direto se o dono pedir "me entrega pronto") |
+| "Faz um stickman de X" / tema ou produto para o bonequinho | produto na biblioteca (CARTAO + fotos) e estrutura E06–E09 | `stickman` (roteiro) → `stickman-3d` (vídeo) · G2 e G4 direto se o dono pedir "me entrega pronto" |
+| "Faz um vídeo de X" / ideia, tema ou história para o estilo dos virais / "bonequinho em 3D" | `CEREBRO.md` + modelo `exemplos/marrecos/`; com produto, ele na biblioteca | `stickman-3d` ✋ G2 → ✋ G4 |
 | Manda métricas / prints do TikTok Studio | linha do post no `REGISTRO.md` | `leitura-metricas` → `proxima-variacao` ✋ G5 |
 | "O que a gente faz hoje?" / "como está a C01?" | `PAINEL.md`, `MATRIZ.md` abertas, `REGISTRO.md` | card da conta (até 6 linhas) + sugestão |
 
@@ -96,14 +99,14 @@ Conta ativa: **C01 · Malu · BR** (@dicasdamalu8) · nicho saúde e bem-estar.
 ## Mapa do repositório
 ```
 CLAUDE.md                 este arquivo (orquestrador)
-.claude/skills/           extrair-dna · dossie-produto · cardapio-matriz · claude-video · leitura-metricas · proxima-variacao
+.claude/skills/           extrair-dna · dossie-produto · cardapio-matriz · claude-video · stickman · stickman-3d · leitura-metricas · proxima-variacao
 00-SISTEMA/               REGRAS · FLUXO (bibliotecas, matriz, fila) · CONTRATOS · NOMENCLATURA · CONDUCAO-EXEMPLO · MODELOS/ · CORRECOES · MECANICAS-MOTION
-01-BASE/                  métodos (Jéssica, Nick, PROCESSO, DOSSIE-ANGULOS…) · ver 01-BASE/LEIA.md · STICKMAN/ (FORMATO, master prompt original, referências)
+01-BASE/                  métodos (Jéssica, Nick, PROCESSO, DOSSIE-ANGULOS…) · ver 01-BASE/LEIA.md · STICKMAN/ (FORMATO, master prompt original, referências · BIBLIOTECA-3D/ = CEREBRO, medições, VISUAL/ pranchas para a IA, BIBLIOTECA-VISUAL.html do dono)
 02-CONTAS/C01-MALU-BR/    PERFIL · REGISTRO · KIT-VISUAL · VOZ
 03-PRODUTOS/              INDICE · P-{MARCA}-{NOME}/ PRODUTO · ANGULOS · fotos/
 04-ESTRUTURAS/            INDICE · E{NN}-{CENA}-{VIRADA}/ DNA · viral.mp4 · transcricao.txt · quadros/
 05-VIDEOS/                {MATRIZ}/ MATRIZ · CARDAPIO · {ÂNGULO}/ ROTEIRO · motion/ · final/ · POST
-06-FERRAMENTAS/           voz/ (falar_neural.py) · motion-template/ (stickman.html + stickman/ boneco, motor, efeitos · ilustras/ 213 Fluent 3D) · mvm/
+06-FERRAMENTAS/           motor-3d/ (motor 2D-em-3D: render.js, motor/, kits/, exemplos/marrecos, catálogo, gera_pranchas.js) · voz/ (falar_neural.py) · motion-template/ (stickman.html + stickman/ boneco, motor, efeitos · ilustras/ 213 Fluent 3D) · mvm/
 07-PAINEL/                PAINEL (contas + fila do dia)
 _arquivo/                 o pacote OpenClaw original, inteiro (referência, não roda)
 ```

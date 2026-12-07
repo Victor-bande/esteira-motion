@@ -1,7 +1,7 @@
-// kits/arroz.js · v1 · 06/12/2026 · arrozal alagado: água que reflete o céu, touceiras de arroz (crescem, douram, são comidas), taipas, placas, sacos.
+// kits/arroz.js · v2 · 07/12/2026 · arrozal alagado: água que reflete o céu, touceiras de arroz (crescem, douram, são comidas), taipas, placas, sacos.
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
-import { materialPBR, rng, grama } from '../mundo.js';
+import { materialPBR, rng, grama, GLSL_RUIDO } from '../mundo.js';
 import { anima } from '../curvas.js';
 const lin = h => new THREE.Color(h);
 // ---------- água parada (marolinha = mapa de normal periódico, anda devagar) ----------
@@ -18,6 +18,17 @@ function normalAgua(M) {
 }
 export function agua(M, [x0, z0, x1, z1], { y = 0.06, cor = '#353f2b', tam = 5, reflexo = 1.5 } = {}) {
   const mat = new THREE.MeshStandardMaterial({ color: cor, roughness: 0.05, metalness: 0, normalMap: normalAgua(M), normalScale: new THREE.Vector2(0.3, 0.3), envMap: M.cena.environment, envMapIntensity: reflexo });
+  // água de verdade: 2 camadas de marola cruzadas, barro turvo por manchas, lentilha-d'água boiando (fosca) — quebra o "plástico"
+  mat.onBeforeCompile = s => { s.uniforms.uTempo = M.u.tempo;
+    s.vertexShader = 'varying vec3 vMundo;\n' + s.vertexShader.replace('#include <worldpos_vertex>', '#include <worldpos_vertex>\n vMundo = (modelMatrix * vec4(transformed, 1.0)).xyz;');
+    s.fragmentShader = 'varying vec3 vMundo; uniform float uTempo; float lent;\n' + GLSL_RUIDO + '\n' + s.fragmentShader
+      .replace('#include <color_fragment>', `#include <color_fragment>
+        vec2 cel = floor(vMundo.xz * 7.0), fr = fract(vMundo.xz * 7.0) - 0.5 - (vec2(h2(cel + 3.1), h2(cel + 7.7)) - 0.5) * 0.5;
+        lent = (1.0 - smoothstep(0.08, 0.11, length(fr) / (0.4 + h2(cel)))) * step(0.62, h2(cel * 1.37)) * smoothstep(0.45, 0.7, ruido2(vMundo.xz * 0.35 + 11.0));
+        diffuseColor.rgb *= 0.75 + 0.5 * ruido2(vMundo.xz * 0.45); diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.16, 0.3, 0.05), lent);`)
+      .replace('#include <roughnessmap_fragment>', '#include <roughnessmap_fragment>\n roughnessFactor = mix(roughnessFactor + 0.08 * ruido2(vMundo.xz * 0.9), 0.85, lent);')
+      .replace('#include <normal_fragment_maps>', THREE.ShaderChunk.normal_fragment_maps.replaceAll('texture2D( normalMap, vNormalMapUv ).xyz * 2.0 - 1.0',
+        '(texture2D( normalMap, vNormalMapUv ).xyz + texture2D( normalMap, mat2(0.6, 0.8, -0.8, 0.6) * vNormalMapUv * 1.73 + vec2(-uTempo * 0.017, uTempo * 0.009) ).xyz) - 1.0') + '\n normal = normalize(mix(normal, vNormal, lent));'); };
   const w = x1 - x0, d = z1 - z0, g = new THREE.PlaneGeometry(w, d); g.rotateX(-Math.PI / 2); const uv = g.attributes.uv;
   for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * w / tam, uv.getY(i) * d / tam);
   const m = new THREE.Mesh(g, mat); m.position.set((x0 + x1) / 2, y, (z0 + z1) / 2); m.receiveShadow = true; M.cena.add(m);
