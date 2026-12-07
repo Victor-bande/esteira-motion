@@ -108,7 +108,7 @@ let R = null;
 window.iniciar = async () => {
   await carregaCurvas('../../01-BASE/STICKMAN/BIBLIOTECA-3D/curvas.json');
   const tempos = await (await fetch(Q.get('tempos'))).json(); montaLegenda(tempos); M.tempos = tempos;
-  M.look = { expo: 1.0, sat: 1.0, contraste: 1.04, vinheta: 0.14, preto: 0.06, balanco: '#ffffff', tinta: '#ffffff', ceu: 1, sol: 1, amb: 1 };   // calibrado: medição do teste × virais (06/12) · preto = sombra arejada (5º percentil 0,14 nos virais, 07/12)
+  M.look = { expo: 1.0, sat: 1.16, contraste: 1.08, vinheta: 0.14, preto: 0.06, balanco: '#ffffff', tinta: '#ffffff', ceu: 1, sol: 1, amb: 1 };   // calibrado: medição × virais · preto = sombra arejada (5º percentil 0,14) e sat/contraste compensam o que ela lava (07/12)
   const mod = await import('./../' + Q.get('cena')); R = await mod.default(M);
   R.planos.sort((a, b) => a.ini - b.ini); for (let i = 0; i < R.planos.length; i++) R.planos[i].fim = R.planos[i + 1] ? R.planos[i + 1].ini : R.duracao;
   for (const [quem, b] of Object.entries(R.falas || {})) for (const f of tempos.filter(x => x.quem === quem)) M.bonecos[b].fala(f.inicio, f.fim, f.palavras);
